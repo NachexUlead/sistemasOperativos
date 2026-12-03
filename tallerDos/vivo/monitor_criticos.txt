@@ -1,0 +1,12 @@
+2026-11-02 08:00:12 [CRITICAL] api-gateway[1606]: Servicio pagos no responde
+2026-11-02 08:00:17 [CRITICAL] auth[1125]: Servicio reportes no responde
+2026-11-02 08:00:27 [CRITICAL] pagos[9937]: Base de datos fuera de línea
+2026-11-02 08:00:28 [CRITICAL] inventario[9047]: Servicio inventario no responde
+2026-11-02 08:00:29 [CRITICAL] reportes[8842]: Intentos de acceso masivos detectados desde 45.33.12.9
+2026-11-02 08:00:36 [CRITICAL] inventario[1613]: Servicio correo no responde
+2026-11-02 08:00:36 [CRITICAL] api-gateway[6301]: Servicio reportes no responde
+2026-11-02 08:00:37 [CRITICAL] reportes[6095]: Intentos de acceso masivos detectados desde 186.15.70.120
+2026-11-02 08:00:37 [CRITICAL] reportes[7887]: Base de datos fuera de línea
+2026-11-02 08:00:38 [CRITICAL] inventario[2514]: Intentos de acceso masivos detectados desde 45.33.12.9
+2026-11-02 08:00:40 [CRITICAL] api-gateway[6347]: Servicio pagos no responde
+2026-11-02 08:00:48 [CRITICAL] reportes[3078]: Intentos de acceso masivos detectados desde 192.168.1.10

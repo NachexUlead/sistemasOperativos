@@ -1,0 +1,3 @@
+[simulador] Escribiendo en vivo/app_vivo.log a 3.0 líneas/s. Ctrl+C para detener.
+
+[simulador] Fin. 242 líneas escritas.

@@ -1,0 +1,7 @@
+Java 11: descargando OpenJDK11U-jdk_x64_linux_hotspot_11.0.33_10.tar.gz
+Java 17: descargando OpenJDK17U-jdk_x64_linux_hotspot_17.0.21_9.tar.gz
+Java 21: descargando OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar.gz
+Java 17: instalado; SHA-256 correcto.
+Java 11: instalado; SHA-256 correcto.
+Java 21: instalado; SHA-256 correcto.
+Instalación completa. Activar con: source ./cambiar_java.sh 17

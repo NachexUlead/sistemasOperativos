@@ -1,0 +1,100 @@
+2026-11-02 07:33:17 [DEBUG] inventario[5012]: Consulta SQL ejecutada en 576 ms
+2026-11-02 07:33:18 [INFO] auth[4257]: Health check OK
+2026-11-02 07:33:22 [INFO] pagos[4527]: Pedido #2519 creado correctamente
+2026-11-02 07:33:25 [DEBUG] api-gateway[2291]: Payload recibido de 75774 bytes
+2026-11-02 07:33:30 [WARN] api-gateway[5554]: Token próximo a expirar para fabian
+2026-11-02 07:33:31 [INFO] correo[5010]: Usuario admin cerró sesión
+2026-11-02 07:33:33 [DEBUG] correo[6155]: Consulta SQL ejecutada en 2689 ms
+2026-11-02 07:33:36 [INFO] api-gateway[7543]: Pedido #3266 creado correctamente
+2026-11-02 07:33:41 [INFO] auth[7304]: Reporte mensual generado en 2445 ms
+2026-11-02 07:33:43 [INFO] pagos[8433]: Usuario carla inició sesión desde 192.168.1.22
+2026-11-02 07:33:45 [INFO] correo[1009]: Correo enviado a bruno@ejemplo.com
+2026-11-02 07:33:51 [DEBUG] api-gateway[2133]: Payload recibido de 16928 bytes
+2026-11-02 07:33:56 [ERROR] reportes[4295]: Disco /var al 73% de capacidad
+2026-11-02 07:33:57 [DEBUG] correo[4770]: Payload recibido de 9405 bytes
+2026-11-02 07:34:00 [INFO] api-gateway[4510]: Correo enviado a hugo@ejemplo.com
+2026-11-02 07:34:02 [INFO] reportes[1887]: Health check OK
+2026-11-02 07:34:05 [INFO] inventario[8579]: Usuario admin cerró sesión
+2026-11-02 07:34:10 [WARN] pagos[7658]: Token próximo a expirar para ana
+2026-11-02 07:34:12 [INFO] reportes[8973]: Usuario ana cerró sesión
+2026-11-02 07:34:15 [WARN] pagos[1931]: Tiempo de respuesta alto: 3492 ms en /api/productos
+2026-11-02 07:34:18 [DEBUG] auth[7868]: Payload recibido de 41567 bytes
+2026-11-02 07:34:22 [INFO] inventario[2188]: Usuario admin inició sesión desde 10.0.0.17
+2026-11-02 07:34:27 [INFO] pagos[8179]: Correo enviado a admin@ejemplo.com
+2026-11-02 07:34:32 [DEBUG] auth[2753]: Payload recibido de 35797 bytes
+2026-11-02 07:34:35 [INFO] auth[2512]: Health check OK
+2026-11-02 07:34:38 [INFO] auth[2832]: Usuario ana inició sesión desde 201.204.33.8
+2026-11-02 07:34:39 [INFO] auth[6862]: Usuario bruno cerró sesión
+2026-11-02 07:34:44 [INFO] pagos[3900]: Reporte mensual generado en 106 ms
+2026-11-02 07:34:47 [DEBUG] api-gateway[4644]: Consulta SQL ejecutada en 3349 ms
+2026-11-02 07:34:49 [WARN] inventario[6753]: Token próximo a expirar para ana
+2026-11-02 07:34:50 [INFO] reportes[6139]: Reporte mensual generado en 2488 ms
+2026-11-02 07:34:53 [WARN] reportes[4228]: Reintento 2/3 conectando a la base de datos
+2026-11-02 07:34:56 [INFO] inventario[3085]: Usuario carla cerró sesión
+2026-11-02 07:34:57 [INFO] correo[6279]: Reporte mensual generado en 1814 ms
+2026-11-02 07:35:01 [INFO] pagos[6085]: Usuario ana cerró sesión
+2026-11-02 07:35:04 [INFO] pagos[7291]: Reporte mensual generado en 1641 ms
+2026-11-02 07:35:07 [INFO] auth[8478]: Usuario admin cerró sesión
+2026-11-02 07:35:09 [ERROR] api-gateway[3607]: Disco /var al 85% de capacidad
+2026-11-02 07:35:11 [DEBUG] inventario[4841]: Cache hit para clave user:6238
+2026-11-02 07:35:15 [DEBUG] api-gateway[6421]: Payload recibido de 8261 bytes
+2026-11-02 07:35:17 [DEBUG] inventario[5892]: Cache hit para clave user:7865
+2026-11-02 07:35:18 [INFO] reportes[7624]: Health check OK
+2026-11-02 07:35:19 [INFO] api-gateway[3977]: Usuario diego inició sesión desde 45.33.12.9
+2026-11-02 07:35:23 [WARN] inventario[2341]: Token próximo a expirar para fabian
+2026-11-02 07:35:25 [DEBUG] pagos[4908]: Consulta SQL ejecutada en 1944 ms
+2026-11-02 07:35:30 [INFO] pagos[6096]: Usuario root inició sesión desde 186.15.70.120
+2026-11-02 07:35:35 [INFO] reportes[5941]: Health check OK
+2026-11-02 07:35:38 [INFO] api-gateway[9031]: Usuario hugo inició sesión desde 10.0.0.5
+2026-11-02 07:35:40 [WARN] correo[8921]: Token próximo a expirar para diego
+2026-11-02 07:35:43 [INFO] auth[9098]: Pedido #8988 creado correctamente
+2026-11-02 07:35:48 [INFO] correo[4130]: Usuario admin inició sesión desde 10.0.0.17
+2026-11-02 07:35:50 [INFO] pagos[6016]: Health check OK
+2026-11-02 07:35:53 [INFO] pagos[2976]: Health check OK
+2026-11-02 07:35:57 [ERROR] correo[5636]: Login fallido para usuario diego desde 201.204.33.8
+2026-11-02 07:35:58 [DEBUG] auth[5786]: Payload recibido de 83706 bytes
+2026-11-02 07:36:01 [INFO] auth[5136]: Reporte mensual generado en 472 ms
+2026-11-02 07:36:06 [DEBUG] pagos[2940]: Payload recibido de 79571 bytes
+2026-11-02 07:36:11 [CRITICAL] inventario[1986]: Intentos de acceso masivos detectados desde 45.33.12.9
+2026-11-02 07:36:12 [DEBUG] api-gateway[8699]: Cache hit para clave user:4792
+2026-11-02 07:36:15 [WARN] pagos[7965]: Tiempo de respuesta alto: 2235 ms en /logout
+2026-11-02 07:36:19 [WARN] inventario[8195]: Tiempo de respuesta alto: 1924 ms en /static/app.js
+2026-11-02 07:36:23 [INFO] auth[2496]: Usuario elena cerró sesión
+2026-11-02 07:36:28 [INFO] correo[8141]: Health check OK
+2026-11-02 07:36:33 [INFO] reportes[9117]: Pedido #7561 creado correctamente
+2026-11-02 07:36:38 [INFO] correo[1018]: Health check OK
+2026-11-02 07:36:42 [WARN] pagos[5375]: Uso de memoria al 95%
+2026-11-02 07:36:43 [INFO] correo[7684]: Usuario bruno inició sesión desde 10.0.0.5
+2026-11-02 07:36:46 [INFO] api-gateway[4993]: Reporte mensual generado en 2262 ms
+2026-11-02 07:36:51 [INFO] auth[5634]: Health check OK
+2026-11-02 07:36:53 [INFO] pagos[4912]: Correo enviado a ana@ejemplo.com
+2026-11-02 07:36:59 [INFO] auth[3068]: Correo enviado a hugo@ejemplo.com
+2026-11-02 07:37:01 [INFO] pagos[2225]: Reporte mensual generado en 3206 ms
+2026-11-02 07:37:04 [INFO] reportes[8994]: Correo enviado a elena@ejemplo.com
+2026-11-02 07:37:09 [INFO] reportes[5906]: Usuario elena inició sesión desde 201.204.33.8
+2026-11-02 07:37:11 [INFO] pagos[3785]: Usuario diego cerró sesión
+2026-11-02 07:37:13 [INFO] auth[8622]: Pedido #9955 creado correctamente
+2026-11-02 07:37:17 [INFO] inventario[4263]: Reporte mensual generado en 3500 ms
+2026-11-02 07:37:19 [ERROR] reportes[7484]: Timeout conectando a db-primaria:5432
+2026-11-02 07:37:23 [INFO] reportes[3240]: Health check OK
+2026-11-02 07:37:28 [INFO] api-gateway[3877]: Usuario admin cerró sesión
+2026-11-02 07:37:32 [INFO] auth[8673]: Usuario gaby inició sesión desde 201.204.33.8
+2026-11-02 07:37:33 [INFO] reportes[5295]: Correo enviado a diego@ejemplo.com
+2026-11-02 07:37:38 [INFO] auth[8606]: Health check OK
+2026-11-02 07:37:40 [INFO] api-gateway[8432]: Pedido #9850 creado correctamente
+2026-11-02 07:37:42 [ERROR] auth[7070]: Login fallido para usuario fabian desde 201.204.33.8
+2026-11-02 07:37:43 [INFO] auth[8450]: Usuario root inició sesión desde 192.168.1.10
+2026-11-02 07:37:45 [WARN] correo[4394]: Uso de memoria al 74%
+2026-11-02 07:37:49 [DEBUG] auth[3159]: Consulta SQL ejecutada en 1472 ms
+2026-11-02 07:37:52 [DEBUG] auth[8802]: Cache hit para clave user:6931
+2026-11-02 07:37:56 [ERROR] reportes[9543]: Timeout conectando a db-primaria:5432
+2026-11-02 07:37:57 [DEBUG] correo[3430]: Consulta SQL ejecutada en 521 ms
+2026-11-02 07:38:00 [INFO] reportes[2874]: Health check OK
+2026-11-02 07:38:02 [DEBUG] api-gateway[6120]: Payload recibido de 20106 bytes
+2026-11-02 07:38:07 [INFO] pagos[1982]: Correo enviado a bruno@ejemplo.com
+2026-11-02 07:38:12 [INFO] inventario[2697]: Correo enviado a hugo@ejemplo.com
+2026-11-02 07:38:13 [INFO] pagos[8030]: Correo enviado a elena@ejemplo.com
+2026-11-02 07:38:15 [INFO] pagos[7566]: Usuario admin inició sesión desde 10.0.0.17
+2026-11-02 07:38:18 [INFO] correo[2391]: Usuario ana inició sesión desde 192.168.1.22
+2026-11-02 07:38:21 [INFO] pagos[9394]: Usuario elena inició sesión desde 45.33.12.9
+2026-11-02 07:38:27 [DEBUG] pagos[5938]: Consulta SQL ejecutada en 3148 ms

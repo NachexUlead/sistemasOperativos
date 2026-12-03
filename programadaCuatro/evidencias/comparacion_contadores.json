@@ -1,0 +1,12 @@
+{
+  "bloqueo": {
+    "solicitudes": 5,
+    "no_inmediatas": 2,
+    "asignaciones": 3
+  },
+  "cola": {
+    "solicitudes": 3,
+    "no_inmediatas": 2,
+    "asignaciones": 3
+  }
+}

@@ -1,0 +1,28 @@
+$ python3 simulador_log.py --lineas 500 --semilla 42 --rafagas
+[simulador] 500 líneas escritas en app.log
+
+$ ls -l app.log
+-rwxrwxrwx 1 ignacio_marin ignacio_marin 38665 Nov  2 07:58 app.log
+
+$ wc -l app.log
+500 app.log
+
+$ python3 simulador_log.py --help
+usage: simulador_log.py [-h] [--archivo ARCHIVO] [--formato {app,web}]
+                        [--tasa TASA] [--duracion DURACION] [--lineas LINEAS]
+                        [--rafagas] [--rotar ROTAR] [--semilla SEMILLA]
+                        [--anexar]
+
+Simulador de archivos .log para practicar tail/grep.
+
+options:
+  -h, --help           show this help message and exit
+  --archivo ARCHIVO    archivo de salida (por defecto app.log)
+  --formato {app,web}  app (aplicación) o web (access.log)
+  --tasa TASA          líneas por segundo en modo continuo
+  --duracion DURACION  segundos a ejecutar (0 = infinito)
+  --lineas LINEAS      modo lote: genera N líneas y termina
+  --rafagas            alterna 20 s normales con 5 s de errores
+  --rotar ROTAR        rota el archivo cada N líneas (0 = no rotar)
+  --semilla SEMILLA    semilla aleatoria para resultados reproducibles
+  --anexar             agrega al archivo existente en vez de vaciarlo

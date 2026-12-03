@@ -1,0 +1,31 @@
+lab3$ uname -sr; . /etc/os-release; echo "$PRETTY_NAME"
+Linux 6.6.87.2-microsoft-standard-WSL2
+Ubuntu 24.04.3 LTS
+lab3$ for v in 11 17 21; do echo "JDK $v"; "$B/jdks/jdk-$v/bin/java" --version | head -n 1; "$B/jdks/jdk-$v/bin/javac" -
+-version; done
+JDK 11
+openjdk 11.0.33 2026-10-20
+javac 11.0.33
+JDK 17
+openjdk 17.0.21 2026-10-20
+javac 17.0.21
+JDK 21
+openjdk 21.0.13 2026-10-20 LTS
+javac 21.0.13
+lab3$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

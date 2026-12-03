@@ -1,0 +1,18 @@
+PID=588, modo=chunks, archivo=/home/ignacio_marin/.local/share/laboratorio4/datos_originales/ventas_20gb.csv, filas_limitadas=todas
+
+Top 10 por region y categoria (importe acumulado):
+region     categoria  
+Caribe     Libros         1.619960e+11
+Occidente  Electronica    1.616577e+11
+           Alimentos      1.616199e+11
+Pacifico   Salud          1.615195e+11
+Central    Deportes       1.614430e+11
+Caribe     Deportes       1.613753e+11
+Norte      Salud          1.613639e+11
+Central    Salud          1.613596e+11
+           Libros         1.613441e+11
+Pacifico   Libros         1.613416e+11
+
+Filas procesadas: 457,526,148
+Duración: 365.57 s
+RSS máximo del proceso: 93.8 MiB

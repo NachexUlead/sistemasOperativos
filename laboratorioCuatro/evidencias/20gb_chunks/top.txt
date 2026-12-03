@@ -1,0 +1,1406 @@
+
+2026-11-27T16:21:48.346984+00:00
+top - 10:21:48 up 3 min,  1 user,  load average: 1.12, 0.50, 0.19
+Tasks:  25 total,   1 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   6838.3 free,    728.5 used,  16630.7 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23159.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.30 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.11 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.53 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.21 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.08 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.00 vmstat
+    586 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:21:58.387085+00:00
+top - 10:21:58 up 3 min,  1 user,  load average: 0.95, 0.48, 0.19
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.9 us,  2.5 sy,  0.0 ni, 87.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   6828.8 free,    735.8 used,  16632.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23152.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  405024  41444  17664 R  90.0   0.2   0:00.91 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.30 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.11 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.53 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.22 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.09 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.00 vmstat
+    598 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:22:09.597768+00:00
+top - 10:22:09 up 3 min,  1 user,  load average: 0.96, 0.50, 0.20
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.1 us,  2.5 sy,  0.0 ni, 86.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   6775.3 free,    787.5 used,  16634.5 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23100.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472356  92308  27776 R 120.0   0.4   0:11.36 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.30 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.11 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.57 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.22 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.11 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.00 vmstat
+    610 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:22:19.607628+00:00
+top - 10:22:19 up 4 min,  1 user,  load average: 0.96, 0.52, 0.21
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.6 us,  3.8 sy,  0.0 ni, 88.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   6773.8 free,    788.9 used,  16634.5 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23099.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  468816  89412  27776 R  90.9   0.4   0:21.72 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.30 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.11 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.59 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.23 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.13 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.00 vmstat
+    621 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:22:29.610788+00:00
+top - 10:22:29 up 4 min,  1 user,  load average: 0.97, 0.54, 0.22
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.9 us,  2.4 sy,  0.0 ni, 84.5 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   6780.4 free,    782.3 used,  16634.5 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23105.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  463620  83996  27776 R 100.0   0.3   0:32.01 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.30 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.11 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.62 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.25 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.15 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.00 vmstat
+    633 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:22:40.873084+00:00
+top - 10:22:41 up 4 min,  1 user,  load average: 0.97, 0.55, 0.23
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.9 us,  3.7 sy,  0.0 ni, 86.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   6493.9 free,    783.8 used,  16919.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23104.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  468620  89592  27776 R 110.0   0.4   0:42.37 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.30 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.65 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.25 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.18 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.01 vmstat
+    647 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:22:50.886656+00:00
+top - 10:22:51 up 4 min,  1 user,  load average: 0.98, 0.57, 0.24
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.5 us,  3.6 sy,  0.0 ni, 86.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   5842.8 free,    783.8 used,  17570.4 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23104.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472552  92736  27776 R 100.0   0.4   0:52.78 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.30 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.68 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.26 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.20 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.01 vmstat
+    659 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:23:00.897952+00:00
+top - 10:23:01 up 4 min,  1 user,  load average: 0.98, 0.58, 0.24
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  3.6 sy,  0.0 ni, 85.5 id,  1.2 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   5226.2 free,    797.0 used,  18174.0 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23091.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  453384  83444  27776 R 100.0   0.3   1:02.91 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.31 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.71 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.27 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.21 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.01 vmstat
+    673 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:23:12.162483+00:00
+top - 10:23:12 up 4 min,  1 user,  load average: 0.99, 0.60, 0.25
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  2.4 sy,  0.0 ni, 85.5 id,  1.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   4585.1 free,    791.7 used,  18820.4 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23096.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  465500  83820  27776 R 100.0   0.3   1:13.07 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   42168  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.31 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.73 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.29 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.24 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.02 vmstat
+    685 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:23:22.168898+00:00
+top - 10:23:22 up 5 min,  1 user,  load average: 0.99, 0.61, 0.26
+Tasks:  29 total,   2 running,  27 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  4.8 sy,  0.0 ni, 86.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   4007.8 free,    771.8 used,  19417.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23116.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  449336  84700  27776 R  90.9   0.3   1:23.50 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.32 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.77 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.29 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.26 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.02 vmstat
+    698 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+    700 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+    707 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+    709 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:23:32.184175+00:00
+top - 10:23:32 up 5 min,  1 user,  load average: 0.99, 0.62, 0.27
+Tasks:  29 total,   2 running,  27 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.6 us,  3.6 sy,  0.0 ni, 85.5 id,  1.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3587.0 free,    778.7 used,  19831.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23109.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  465272  83496  27776 R  90.0   0.3   1:33.76 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.33 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.32 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.80 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.30 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.28 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.02 vmstat
+    718 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+    719 root      20   0   25552   3860   2048 S   0.0   0.0   0:00.00 (udev-worker)
+    720 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+    724 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:23:43.368438+00:00
+top - 10:23:43 up 5 min,  1 user,  load average: 0.99, 0.64, 0.28
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.6 us,  3.6 sy,  0.0 ni, 85.5 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   3287.9 free,    781.5 used,  20127.8 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23106.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  449592  82748  27776 R 100.0   0.3   1:43.98 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.33 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.84 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.32 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.30 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.02 vmstat
+    738 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:23:53.374750+00:00
+top - 10:23:53 up 5 min,  1 user,  load average: 0.99, 0.65, 0.29
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  4.8 sy,  0.0 ni, 86.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3298.2 free,    771.2 used,  20127.8 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23117.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  449592  82312  27776 R 109.1   0.3   1:54.41 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.33 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.87 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.32 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.33 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.02 vmstat
+    750 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:24:03.380838+00:00
+top - 10:24:03 up 5 min,  1 user,  load average: 1.00, 0.66, 0.29
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  2.4 sy,  0.0 ni, 85.5 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   3293.8 free,    775.6 used,  20127.8 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23112.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  452496  86324  27776 R 110.0   0.4   2:04.90 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.33 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.90 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.33 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.34 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.02 vmstat
+    762 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:24:13.388397+00:00
+top - 10:24:13 up 5 min,  1 user,  load average: 1.00, 0.67, 0.30
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.8 us,  1.2 sy,  0.0 ni, 83.7 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  23888.2 total,   3297.1 free,    772.2 used,  20127.8 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23116.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  452100  84400  27776 R 110.0   0.3   2:15.20 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.33 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.94 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.34 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.37 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.03 vmstat
+    774 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:24:24.625355+00:00
+top - 10:24:24 up 6 min,  1 user,  load average: 1.00, 0.68, 0.31
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.2 us,  0.0 sy,  0.0 ni, 86.6 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   3299.1 free,    770.2 used,  20127.8 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23118.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  468676  87332  27776 R  90.0   0.4   2:25.53 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.33 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.27 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:00.97 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.35 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.39 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.03 vmstat
+    786 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:24:34.641078+00:00
+top - 10:24:34 up 6 min,  1 user,  load average: 1.00, 0.69, 0.32
+Tasks:  28 total,   2 running,  26 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.7 us,  3.6 sy,  0.0 ni, 85.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3291.3 free,    778.1 used,  20127.8 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23110.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  449592  81064  27776 R 100.0   0.3   2:35.98 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.33 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.04 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.36 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.42 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.03 vmstat
+    796 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+    797 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+    800 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:24:44.650255+00:00
+top - 10:24:44 up 6 min,  1 user,  load average: 1.00, 0.70, 0.33
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  2.4 sy,  0.0 ni, 84.3 id,  0.0 wa,  0.0 hi,  2.4 si,  0.0 st 
+MiB Mem :  23888.2 total,   3296.3 free,    773.0 used,  20127.9 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23115.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  452412  82628  27776 R 110.0   0.3   2:46.40 python3
+    828 ignacio+  20   0    8724   4992   2944 R  10.0   0.0   0:00.01 top
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.35 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.07 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.37 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.44 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.04 vmstat
+
+2026-11-27T16:24:55.883717+00:00
+top - 10:24:56 up 6 min,  1 user,  load average: 1.00, 0.71, 0.33
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.0 us,  1.2 sy,  0.0 ni, 86.6 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   3295.6 free,    773.7 used,  20127.9 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23114.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472780  93036  27776 R 100.0   0.4   2:56.79 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.35 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.27 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.38 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.47 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.05 vmstat
+    843 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:25:05.921169+00:00
+top - 10:25:06 up 6 min,  1 user,  load average: 1.00, 0.72, 0.34
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.1 us,  2.5 sy,  0.0 ni, 86.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3295.0 free,    774.3 used,  20127.9 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23113.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  453524  84912  27776 R 110.0   0.3   3:07.16 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.35 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.31 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.39 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.49 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.05 vmstat
+    855 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:25:15.934927+00:00
+top - 10:25:16 up 6 min,  1 user,  load average: 1.00, 0.73, 0.35
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.9 us,  2.4 sy,  0.0 ni, 84.5 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   3289.3 free,    780.0 used,  20127.9 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23108.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472696  92952  27776 R 100.0   0.4   3:17.53 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.35 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.35 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.40 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.52 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.05 vmstat
+    867 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:25:27.177021+00:00
+top - 10:25:27 up 7 min,  1 user,  load average: 1.00, 0.74, 0.36
+Tasks:  34 total,   3 running,  31 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  2.4 sy,  0.0 ni, 86.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3294.7 free,    774.5 used,  20128.0 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23113.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  452256  83916  27776 R 100.0   0.3   3:28.03 python3
+    901 ignacio+  20   0    2804   1920   1792 R  27.3   0.0   0:00.03 sh
+     90 root      20   0   25548   6400   4736 S  18.2   0.0   0:00.38 systemd-udevd
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.41 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.42 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.55 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.05 vmstat
+    893 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+    894 root      20   0    3080    896    896 S   0.0   0.0   0:00.00 SessionLeader
+    895 root      20   0    3096    896    896 S   0.0   0.0   0:00.00 Relay(901)
+    896 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+    897 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+    898 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+    899 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+    900 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+
+2026-11-27T16:25:37.211868+00:00
+top - 10:25:37 up 7 min,  1 user,  load average: 1.00, 0.75, 0.37
+Tasks:  30 total,   2 running,  28 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.9 us,  1.2 sy,  0.0 ni, 85.7 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   3293.5 free,    775.8 used,  20128.0 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23112.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  468340  87252  27776 R 100.0   0.4   3:38.43 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.38 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.46 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.43 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.57 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.05 vmstat
+    914 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+    915 root      20   0   25552   3860   2048 S   0.0   0.0   0:00.00 (udev-worker)
+    916 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+    921 root      20   0   25552   3732   1920 S   0.0   0.0   0:00.00 (udev-worker)
+    925 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:25:47.240053+00:00
+top - 10:25:47 up 7 min,  1 user,  load average: 1.00, 0.76, 0.37
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.5 us,  3.6 sy,  0.0 ni, 84.5 id,  0.0 wa,  0.0 hi,  2.4 si,  0.0 st 
+MiB Mem :  23888.2 total,   3288.9 free,    780.3 used,  20128.0 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23107.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  452600  82852  27776 R 100.0   0.3   3:48.77 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.69 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.38 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.10 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.52 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.45 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.61 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.06 vmstat
+    937 ignacio+  20   0    8724   4736   2816 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:25:58.471700+00:00
+top - 10:25:58 up 7 min,  1 user,  load average: 1.00, 0.77, 0.38
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.8 us,  2.4 sy,  0.0 ni, 87.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3288.2 free,    781.0 used,  20128.0 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23107.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  453336  84296  27776 R 120.0   0.3   3:59.15 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.38 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.61 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.50 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.66 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.07 vmstat
+    949 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:26:08.486072+00:00
+top - 10:26:08 up 7 min,  1 user,  load average: 1.00, 0.78, 0.39
+Tasks:  31 total,   3 running,  28 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.9 us, 11.1 sy,  0.0 ni, 77.8 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   3266.3 free,    802.9 used,  20128.0 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23085.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    964 ignacio+  20   0  384376  29888  13184 R 109.1   0.1   0:01.99 python3
+    588 ignacio+  20   0  472976  93140  27776 R 100.0   0.4   4:09.43 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.40 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.74 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.51 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.71 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.07 vmstat
+    960 root      20   0    3080    896    896 S   0.0   0.0   0:00.00 SessionLeader
+    961 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.01 (udev-worker)
+    962 root      20   0    3096    896    896 S   0.0   0.0   0:00.00 Relay(964)
+    963 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+    974 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.01 top
+
+2026-11-27T16:26:18.512422+00:00
+top - 10:26:18 up 7 min,  1 user,  load average: 1.15, 0.82, 0.40
+Tasks:  29 total,   2 running,  27 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 21.2 us,  3.5 sy,  0.0 ni, 72.9 id,  0.0 wa,  0.0 hi,  2.4 si,  0.0 st 
+MiB Mem :  23888.2 total,   3276.1 free,    791.7 used,  20129.4 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23096.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472696  92868  27776 R  90.9   0.4   4:19.78 python3
+     90 root      20   0   25548   6400   4736 S   9.1   0.0   0:00.43 systemd-udevd
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.83 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.53 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.76 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.09 vmstat
+    988 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+    989 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+    990 root      20   0   25552   3860   2048 S   0.0   0.0   0:00.00 (udev-worker)
+    991 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+
+2026-11-27T16:26:29.730534+00:00
+top - 10:26:29 up 8 min,  1 user,  load average: 1.13, 0.82, 0.41
+Tasks:  29 total,   2 running,  27 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.6 us,  2.4 sy,  0.0 ni, 85.5 id,  0.0 wa,  0.0 hi,  2.4 si,  0.0 st 
+MiB Mem :  23888.2 total,   3293.9 free,    773.9 used,  20129.4 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23114.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  447052  82348  27776 R 100.0   0.3   4:30.04 python3
+    583 ignacio+  20   0   19340  13952   7040 S  10.0   0.1   0:00.79 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.44 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.87 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.54 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.09 vmstat
+   1000 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+   1001 root      20   0   25552   3860   2048 S   0.0   0.0   0:00.00 (udev-worker)
+   1002 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+   1006 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:26:39.736299+00:00
+top - 10:26:39 up 8 min,  1 user,  load average: 1.11, 0.83, 0.42
+Tasks:  30 total,   2 running,  28 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  2.4 sy,  0.0 ni, 85.5 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :  23888.2 total,   3291.4 free,    776.4 used,  20129.4 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23111.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472836  92916  27776 R 110.0   0.4   4:40.47 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.45 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.91 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.55 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.81 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.09 vmstat
+   1019 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+   1020 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+   1021 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+   1022 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+   1035 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:26:49.740781+00:00
+top - 10:26:49 up 8 min,  1 user,  load average: 1.09, 0.84, 0.42
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.6 us,  3.7 sy,  0.0 ni, 87.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3281.6 free,    786.2 used,  20129.4 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23102.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  465220  82176  27776 R 100.0   0.3   4:50.96 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.01 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.45 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.94 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.56 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.83 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.09 vmstat
+   1050 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:26:59.781112+00:00
+top - 10:26:59 up 8 min,  1 user,  load average: 1.08, 0.84, 0.43
+Tasks:  31 total,   2 running,  29 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.8 us,  5.0 sy,  0.0 ni, 86.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3270.5 free,    797.2 used,  20129.5 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23091.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  453240  83108  27776 R 100.0   0.3   5:01.30 python3
+   1064 ignacio+  20   0   19408  14592   7040 D  20.0   0.1   0:00.15 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.45 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.14 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:01.98 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.58 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.85 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.10 vmstat
+   1060 root      20   0    3080    768    768 S   0.0   0.0   0:00.00 SessionLeader
+   1061 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+   1062 root      20   0    3096   1024   1024 S   0.0   0.0   0:00.00 Relay(1064)
+   1063 root      20   0   25552   4372   2560 S   0.0   0.0   0:00.00 (udev-worker)
+   1067 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:27:11.004292+00:00
+top - 10:27:11 up 8 min,  1 user,  load average: 1.06, 0.85, 0.44
+Tasks:  29 total,   2 running,  27 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.9 us,  1.2 sy,  0.0 ni, 86.4 id,  0.0 wa,  0.0 hi,  2.5 si,  0.0 st 
+MiB Mem :  23888.2 total,   3285.8 free,    781.9 used,  20129.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23106.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  452268  83216  27776 R 100.0   0.3   5:11.63 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.46 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.15 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:02.01 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.58 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.88 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.10 vmstat
+   1080 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+   1081 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+   1082 root      20   0   25552   3860   2048 S   0.0   0.0   0:00.00 (udev-worker)
+   1083 root      20   0   25552   3988   2176 S   0.0   0.0   0:00.00 (udev-worker)
+
+2026-11-27T16:27:21.008806+00:00
+top - 10:27:21 up 8 min,  1 user,  load average: 1.05, 0.85, 0.44
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.0 us,  1.2 sy,  0.0 ni, 88.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3291.7 free,    776.0 used,  20129.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23112.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  447692  82860  27776 R 120.0   0.3   5:22.05 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.46 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.15 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:02.03 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.59 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.89 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.10 vmstat
+   1095 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:27:31.027415+00:00
+top - 10:27:31 up 9 min,  1 user,  load average: 1.05, 0.86, 0.45
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.6 us,  3.7 sy,  0.0 ni, 87.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3285.0 free,    782.6 used,  20129.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23105.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  450180  82156  27776 R 110.0   0.3   5:32.60 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.46 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.15 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:02.07 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.60 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.92 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.10 vmstat
+   1122 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:27:42.504936+00:00
+top - 10:27:42 up 9 min,  1 user,  load average: 1.04, 0.86, 0.46
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.8 us,  3.7 sy,  0.0 ni, 86.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3283.4 free,    784.3 used,  20129.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23103.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472552  92628  27776 R 110.0   0.4   5:43.02 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.47 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.15 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:02.09 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.61 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.94 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.10 vmstat
+   1137 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:27:52.512168+00:00
+top - 10:27:52 up 9 min,  1 user,  load average: 1.03, 0.87, 0.46
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.1 us,  2.5 sy,  0.0 ni, 86.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3284.6 free,    783.0 used,  20129.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23105.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472500  92576  27776 R 100.0   0.4   5:53.44 python3
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.47 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.15 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:02.12 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.62 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.96 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.12 vmstat
+   1148 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:28:02.519069+00:00
+top - 10:28:02 up 9 min,  1 user,  load average: 1.03, 0.87, 0.47
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.8 us,  3.7 sy,  0.0 ni, 86.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3284.6 free,    783.0 used,  20129.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23105.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472356  92376  27776 R 110.0   0.4   6:03.88 python3
+    351 ignacio+  20   0   20320  11264   9216 S  10.0   0.0   0:02.15 systemd
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.47 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.15 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.63 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:00.97 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.12 vmstat
+   1160 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:28:13.826790+00:00
+top - 10:28:14 up 9 min,  1 user,  load average: 1.02, 0.88, 0.47
+Tasks:  26 total,   2 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.6 us,  3.7 sy,  0.0 ni, 87.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3280.7 free,    787.0 used,  20129.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23101.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    588 ignacio+  20   0  472696  92664  27776 R 110.0   0.4   6:14.26 python3
+    351 ignacio+  20   0   20320  11264   9216 S  10.0   0.0   0:02.18 systemd
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.47 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.15 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.64 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:01.00 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.12 vmstat
+   1172 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top
+
+2026-11-27T16:28:23.831738+00:00
+top - 10:28:24 up 9 min,  1 user,  load average: 0.94, 0.87, 0.47
+Tasks:  25 total,   1 running,  24 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  23888.2 total,   3332.1 free,    735.5 used,  20129.6 buff/cache     
+MiB Swap:   6144.0 total,   6142.1 free,      1.9 used.  23152.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   21876  12520   9320 S   0.0   0.1   0:01.70 systemd
+      2 root      20   0    3072   1792   1664 S   0.0   0.0   0:00.02 init-systemd(Ub
+      6 root      20   0    3072   1792   1792 S   0.0   0.0   0:00.00 init
+     42 root      19  -1   50364  15616  14720 S   0.0   0.1   0:00.34 systemd-journal
+     90 root      20   0   25548   6400   4736 S   0.0   0.0   0:00.47 systemd-udevd
+    123 systemd+  20   0   21344  12800  10752 S   0.0   0.1   0:00.23 systemd-resolve
+    140 systemd+  20   0   91036   7808   6912 S   0.0   0.0   0:00.12 systemd-timesyn
+    166 root      20   0    4240   2560   2432 S   0.0   0.0   0:00.00 cron
+    167 message+  20   0    9556   5120   4480 S   0.0   0.0   0:00.11 dbus-daemon
+    177 root      20   0   17980   8448   7552 S   0.0   0.0   0:00.15 systemd-logind
+    185 root      20   0 1756628  13056  11264 S   0.0   0.1   0:00.28 wsl-pro-service
+    196 syslog    20   0  222516   5504   4352 S   0.0   0.0   0:00.13 rsyslogd
+    198 root      20   0    3164   2048   1920 S   0.0   0.0   0:00.01 agetty
+    201 root      20   0    3120   1920   1792 S   0.0   0.0   0:00.01 agetty
+    207 root      20   0  107048  18816   9728 S   0.0   0.1   0:00.27 unattended-upgr
+    305 root      20   0    6668   4608   3840 S   0.0   0.0   0:00.00 login
+    351 ignacio+  20   0   20320  11264   9216 S   0.0   0.0   0:02.19 systemd
+    352 ignacio+  20   0   21168   3516   1792 S   0.0   0.0   0:00.00 (sd-pam)
+    376 ignacio+  20   0    6060   3840   2304 S   0.0   0.0   0:00.02 bash
+    485 root      20   0    3080    900    768 S   0.0   0.0   0:00.00 SessionLeader
+    486 root      20   0    3096   1164   1024 S   0.0   0.0   0:00.00 Relay(489)
+    489 ignacio+  20   0   19188  13184   6272 S   0.0   0.1   0:00.65 python3
+    583 ignacio+  20   0   19340  13952   7040 S   0.0   0.1   0:01.02 python3
+    584 ignacio+  20   0    6420   2816   2560 S   0.0   0.0   0:00.12 vmstat
+   1181 ignacio+  20   0    8724   4992   2944 R   0.0   0.0   0:00.00 top

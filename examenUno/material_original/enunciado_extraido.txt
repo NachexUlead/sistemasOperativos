@@ -1,0 +1,40 @@
+Examen 1 
+Sistemas Operativos 
+ULEAD I Cuatrimestre 2026 
+ 
+Instrucciones 
+- Conteste honestamente y antes de consultar cualquier IA, escriba sus ideas y preguntas 
+claves o dudas. Resalte lo que le llame la atención o no entendió. O si del todo no capta o no 
+tiene idea. Exprésese. 
+- Ahí puede usar un LLM. Ponga la pregunta, su respuesta y pídale que le explique qué ideas 
+pueden estar mal, que temas le podrían interesar, que cosa puede explicarle mejor que duda 
+le puede aclarar. COMPARTA LA RESPUESTA. 
+- Desarrolle sus nuevas ideas a partir de la respuesta 
+ 
+ 
+1. Dada su experiencia en las 2 tareas programadas respecto ala ejecución de procesos, ¿qué
+implicaciones ve usted respecto a agregar a esas simulacioneslos conceptos de páginaso
+  
+segmentospara administrar memoria? Puedeexplicarque algoritmos o cambios
+ 
+tendríaque hacer?
+ 
+a.Si tiene ideasy sabe mas o menos que hacer, escríbalo. Si no tiene ideas y no sabe
+que hacer escríbalo también 
+b. En ambos casospregunte honestamente a una IApidiendo una explicación para un
+estudiante de ciencia dedatos resaltando consecuencias o aprendizajes clave.
+2.¿Porquécon lasegmentación de memoriadesaparece la importancia de los enfoques“best 
+   
+fit”y“first fit”para la asignación de memoria?
+   
+3.¿Qué piensa de launiversalización de interfaces de puertos via USB?Puede pensaren
+problemas derivados?  
+4.Investigue un poco sobre cómo implementan la administración de memoria yejecución de
+ 
+ 
+procesos los sistemas operativosmóviles:piense en antes de investigar en cosas
+ 
+particulares de ese entorno que crea importante y escribael impacto quetienen. Luego
+investigue elabore conclusionesdonde indica que aprende o que le sorprende. 
+ 
+ 

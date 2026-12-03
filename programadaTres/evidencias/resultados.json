@@ -1,0 +1,202 @@
+[
+  {
+    "scenario": "01_ajuste_exacto",
+    "strategy": "first",
+    "total": 1120,
+    "used": 120,
+    "free": 1000,
+    "fragmentation": 0,
+    "utilization": 10.714285714285714,
+    "waiting": 0
+  },
+  {
+    "scenario": "01_ajuste_exacto",
+    "strategy": "best",
+    "total": 1120,
+    "used": 120,
+    "free": 1000,
+    "fragmentation": 0,
+    "utilization": 10.714285714285714,
+    "waiting": 0
+  },
+  {
+    "scenario": "02_varias_particiones",
+    "strategy": "first",
+    "total": 1120,
+    "used": 180,
+    "free": 820,
+    "fragmentation": 120,
+    "utilization": 16.071428571428573,
+    "waiting": 0
+  },
+  {
+    "scenario": "02_varias_particiones",
+    "strategy": "best",
+    "total": 1120,
+    "used": 180,
+    "free": 920,
+    "fragmentation": 20,
+    "utilization": 16.071428571428573,
+    "waiting": 0
+  },
+  {
+    "scenario": "03_sin_particion_adecuada",
+    "strategy": "first",
+    "total": 300,
+    "used": 180,
+    "free": 100,
+    "fragmentation": 20,
+    "utilization": 60.0,
+    "waiting": 1
+  },
+  {
+    "scenario": "03_sin_particion_adecuada",
+    "strategy": "best",
+    "total": 300,
+    "used": 180,
+    "free": 100,
+    "fragmentation": 20,
+    "utilization": 60.0,
+    "waiting": 1
+  },
+  {
+    "scenario": "04_rechazado",
+    "strategy": "first",
+    "total": 1120,
+    "used": 0,
+    "free": 1120,
+    "fragmentation": 0,
+    "utilization": 0.0,
+    "waiting": 0
+  },
+  {
+    "scenario": "04_rechazado",
+    "strategy": "best",
+    "total": 1120,
+    "used": 0,
+    "free": 1120,
+    "fragmentation": 0,
+    "utilization": 0.0,
+    "waiting": 0
+  },
+  {
+    "scenario": "05_todas_ocupadas",
+    "strategy": "first",
+    "total": 300,
+    "used": 300,
+    "free": 0,
+    "fragmentation": 0,
+    "utilization": 100.0,
+    "waiting": 1
+  },
+  {
+    "scenario": "05_todas_ocupadas",
+    "strategy": "best",
+    "total": 300,
+    "used": 300,
+    "free": 0,
+    "fragmentation": 0,
+    "utilization": 100.0,
+    "waiting": 1
+  },
+  {
+    "scenario": "06_liberacion",
+    "strategy": "first",
+    "total": 100,
+    "used": 70,
+    "free": 0,
+    "fragmentation": 30,
+    "utilization": 70.0,
+    "waiting": 0
+  },
+  {
+    "scenario": "06_liberacion",
+    "strategy": "best",
+    "total": 100,
+    "used": 70,
+    "free": 0,
+    "fragmentation": 30,
+    "utilization": 70.0,
+    "waiting": 0
+  },
+  {
+    "scenario": "07_libre_total_suficiente",
+    "strategy": "first",
+    "total": 500,
+    "used": 300,
+    "free": 200,
+    "fragmentation": 0,
+    "utilization": 60.0,
+    "waiting": 1
+  },
+  {
+    "scenario": "07_libre_total_suficiente",
+    "strategy": "best",
+    "total": 500,
+    "used": 300,
+    "free": 200,
+    "fragmentation": 0,
+    "utilization": 60.0,
+    "waiting": 1
+  },
+  {
+    "scenario": "08_comparacion",
+    "strategy": "first",
+    "total": 1120,
+    "used": 540,
+    "free": 200,
+    "fragmentation": 380,
+    "utilization": 48.214285714285715,
+    "waiting": 0
+  },
+  {
+    "scenario": "08_comparacion",
+    "strategy": "best",
+    "total": 1120,
+    "used": 540,
+    "free": 500,
+    "fragmentation": 80,
+    "utilization": 48.214285714285715,
+    "waiting": 0
+  },
+  {
+    "scenario": "09_contraejemplo",
+    "strategy": "first",
+    "total": 500,
+    "used": 180,
+    "free": 300,
+    "fragmentation": 20,
+    "utilization": 36.0,
+    "waiting": 0
+  },
+  {
+    "scenario": "09_contraejemplo",
+    "strategy": "best",
+    "total": 500,
+    "used": 180,
+    "free": 200,
+    "fragmentation": 120,
+    "utilization": 36.0,
+    "waiting": 0
+  },
+  {
+    "scenario": "10_salto_cola",
+    "strategy": "first",
+    "total": 400,
+    "used": 380,
+    "free": 0,
+    "fragmentation": 20,
+    "utilization": 95.0,
+    "waiting": 2
+  },
+  {
+    "scenario": "10_salto_cola",
+    "strategy": "best",
+    "total": 400,
+    "used": 380,
+    "free": 0,
+    "fragmentation": 20,
+    "utilization": 95.0,
+    "waiting": 2
+  }
+]

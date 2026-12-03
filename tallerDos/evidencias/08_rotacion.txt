@@ -1,0 +1,22 @@
+$ cat vivo/generador_rotacion.txt
+[simulador] Escribiendo en vivo/rotacion.log a 5.0 líneas/s. Ctrl+C para detener.
+[simulador] Archivo rotado: vivo/rotacion.log -> vivo/rotacion.log.1
+[simulador] Archivo rotado: vivo/rotacion.log -> vivo/rotacion.log.1
+
+[simulador] Fin. 82 líneas escritas.
+
+$ wc -l salidas/rotacion_descriptor.txt salidas/rotacion_nombre.txt
+  40 salidas/rotacion_descriptor.txt
+  86 salidas/rotacion_nombre.txt
+ 126 total
+
+$ tail -n 2 salidas/rotacion_descriptor.txt; tail -n 3 salidas/rotacion_nombre.txt
+2026-11-02 08:04:47 [INFO] auth[4848]: Health check OK
+2026-11-02 08:04:47 [INFO] reportes[4185]: Health check OK
+tail: 'vivo/rotacion.log' has appeared;  following new file
+2026-11-02 08:04:56 [WARN] api-gateway[3725]: Reintento 2/3 conectando a la base de datos
+2026-11-02 08:04:56 [INFO] api-gateway[3950]: Usuario gaby cerró sesión
+
+$ ls -l vivo/rotacion.log*
+-rwxrwxrwx 1 ignacio_marin ignacio_marin  164 Nov  2 08:04 vivo/rotacion.log
+-rwxrwxrwx 1 ignacio_marin ignacio_marin 3088 Nov  2 08:04 vivo/rotacion.log.1

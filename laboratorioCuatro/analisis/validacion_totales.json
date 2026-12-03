@@ -1,0 +1,30 @@
+[
+  {
+    "case": "0p2gb_chunks",
+    "all_groups_match": true,
+    "max_absolute_error": 0.0,
+    "groups": 42,
+    "expected_rows": 4575207
+  },
+  {
+    "case": "0p2gb_full",
+    "all_groups_match": true,
+    "max_absolute_error": 0.0,
+    "groups": 42,
+    "expected_rows": 4575207
+  },
+  {
+    "case": "20gb_chunks",
+    "all_groups_match": true,
+    "max_absolute_error": 0.0,
+    "groups": 42,
+    "expected_rows": 457526148
+  },
+  {
+    "case": "50gb_chunks",
+    "all_groups_match": true,
+    "max_absolute_error": 0.0,
+    "groups": 42,
+    "expected_rows": 1143817442
+  }
+]

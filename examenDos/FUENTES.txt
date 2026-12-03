@@ -1,0 +1,32 @@
+Fuentes técnicas de consulta para revisar el ensayo
+
+Los enlaces se entregan aparte del texto del examen, conservando la preferencia
+de un documento sin portada ni sección de referencias. Los ejemplos de las
+tareas y el laboratorio corresponden al material del curso en este proyecto.
+
+Arranque de Windows:
+https://learn.microsoft.com/en-us/windows/client-management/advanced-troubleshooting-boot-problems
+
+Procesos e hilos:
+https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads
+https://learn.microsoft.com/en-us/windows/win32/procthread/creating-processes
+
+Planificación:
+https://learn.microsoft.com/en-us/windows/win32/procthread/scheduling
+
+Direcciones virtuales:
+https://learn.microsoft.com/en-us/windows/win32/memory/virtual-address-space
+
+Mensajes e interacción gráfica:
+https://learn.microsoft.com/en-us/windows/win32/winmsg/about-messages-and-message-queues
+
+Escritura y sincronización:
+https://man7.org/linux/man-pages/man2/write.2.html
+https://man7.org/linux/man-pages/man2/fsync.2.html
+
+TCP y TLS:
+https://www.rfc-editor.org/rfc/rfc9293.html
+https://www.rfc-editor.org/rfc/rfc8446.html
+
+Terminación de procesos:
+https://man7.org/linux/man-pages/man2/_exit.2.html

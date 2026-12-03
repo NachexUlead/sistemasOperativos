@@ -1,0 +1,15 @@
+test_archivo_vacio (__main__.PruebasScripts.test_archivo_vacio) ... ok
+test_ausente (__main__.PruebasScripts.test_ausente) ... ok
+test_por_debajo_umbral (__main__.PruebasScripts.test_por_debajo_umbral) ... ok
+test_sin_coincidencias_y_umbral_cero (__main__.PruebasScripts.test_sin_coincidencias_y_umbral_cero) ... ok
+test_umbral_igual_alerta_y_ruta_con_espacios (__main__.PruebasScripts.test_umbral_igual_alerta_y_ruta_con_espacios) ... ok
+test_umbral_invalido (__main__.PruebasScripts.test_umbral_invalido) ... ok
+test_vigilar_parametros_invalidos (__main__.PruebasScripts.test_vigilar_parametros_invalidos) ... ok
+test_vigilar_solo_nuevas_y_filtro (__main__.PruebasScripts.test_vigilar_solo_nuevas_y_filtro) ... ok
+test_vigilar_terminacion_no_deja_hijos (__main__.PruebasScripts.test_vigilar_terminacion_no_deja_hijos) ... ok
+test_web_y_colisiones_de_nombre (__main__.PruebasScripts.test_web_y_colisiones_de_nombre) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 4.307s
+
+OK

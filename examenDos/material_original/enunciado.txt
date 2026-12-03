@@ -1,0 +1,20 @@
+2do Examen Parcial 
+Sistemas Operativos 
+Pregunta Unica 
+ 
+Escriba un ensayo/texto donde primero, cuenta cómo o qué sabía o pensaba del proceso de cómo se 
+ejecuta un programa en su computador, y de qué pasaba cuando su computador arrancaba.  
+Luego, dejando claro lo que sabía o no, relata lo que ocurre cuando un usuario inicia un programa. Dicho 
+programa recibe interacciones del usuario con el sistema operativo y con el programa via teclado y mouse. 
+Tambien imagine que ese programa envía y recibe cierta información via internet al terminar. El programa 
+también guarda una bitácora de actividades del usuario para cada acción que realiza en el disco duro  
+ 
+Describa todo el proceso desde que inicia y termina el programa usando todos los conceptos vistos en 
+clase. Detalle todas las interacciones posibles.  
+ 
+Para la primera parte, use máximo media pagina. Para la segunda, al menos página y media.  
+ 
+ 
+ 
+ENTREGA: 4 DE DICIEMBRE 2026 ANTES DE LA MEDIANOCHE 
+INDIVIDUAL 

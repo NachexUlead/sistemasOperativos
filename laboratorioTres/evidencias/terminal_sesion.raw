@@ -1,0 +1,143 @@
+[?2004hlab3$ B="$HOME/.local/share/laboratorioTres"
+[?2004l[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ uname -sr; . /etc/os-release; echo "$PRETTY_NAME"
+[?2004lLinux 6.6.87.2-microsoft-standard-WSL2
+Ubuntu 24.04.3 LTS
+[?2004hlab3$ for v in 11 17 21; do echo "JDK $v"; "$B/jdks/jdk-$v/bin/java" --version | head -n 1; "$B/jdks/jdk-$v/bin/javac" --version; done
+[?2004lJDK 11
+openjdk 11.0.33 2026-10-20
+javac 11.0.33
+JDK 17
+openjdk 17.0.21 2026-10-20
+javac 17.0.21
+JDK 21
+openjdk 21.0.13 2026-10-20 LTS
+javac 21.0.13
+[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ nano cambiar_java.sh
+[?2004l[?2004h[?1049h[22;0;0t[1;31r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[29;54H(B[0;7m[ Reading... ](B[m[29;52H(B[0;7m[ Read 55 lines ](B[m[H(B[0;7m  GNU nano 7.2                                         cambiar_java.sh                                                  [1;119H(B[m[30d(B[0;7m^G(B[m Help[30;16H(B[0;7m^O(B[m Write Out   (B[0;7m^W(B[m Where Is    (B[0;7m^K(B[m Cut[30;61H(B[0;7m^T(B[m Execute     (B[0;7m^C(B[m Location    (B[0;7mM-U(B[m Undo[106G(B[0;7mM-A(B[m Set Mark[31d(B[0;7m^X(B[m Exit[31;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify     (B[0;7m^/(B[m Go To Line  (B[0;7mM-E(B[m Redo[106G(B[0;7mM-6(B[m Copy[2d[36m#!/usr/bin/env bash[3d# Uso: source ./cambiar_java.sh 11|17|21[4d# Ejecutable: ./cambiar_java.sh 17 cambia los enlaces del usuario; source[5d# actualiza además JAVA_HOME y PATH en la terminal desde la que se invoca.[7d(B[0;1m[32m_lab3_cambiar_java(B[0m[32m()[39m(B[m [32m{[8;3Hif[39m(B[m [32m[[[39m(B[m (B[0;1m[31m$#[39m(B[m [32m!=[39m(B[m 1 [32m||[39m(B[m [32m![39m(B[m (B[0;1m[31m$1[39m(B[m [32m=[39m(B[m~ ^[32m([39m(B[m11[32m|[39m(B[m17[32m|[39m(B[m21[32m)$[39m(B[m [32m]];[39m(B[m [32mthen[9;5H(B[0;1m[34mecho[39m(B[m (B[0;1m[33m'Uso: source ./cambiar_java.sh 11|17|21'[39m(B[m [32m>&[39m(B[m2[10;5H[32mreturn[39m(B[m 2[11;3H[32mfi[12dlocal[39m(B[m version[32m=(B[0;1m[31m$1[39m(B[m raiz[32m=(B[0;1m[31m${LAB3_JAVA_DIR:-$HOME/.local/share/laboratorioTres}[13;3H(B[0m[32mlocal[39m(B[m jdk[32m=(B[0;1m[33m"$raiz/jdks/jdk-$version"[39m(B[m n entrada nuevo_path[32m=(B[0;1m[33m''[14;3H(B[0m[32mlocal(B[0;1m[35m -a[39m(B[m opciones[32m=([39m(B[m--altdir (B[0;1m[33m"$raiz/alternatives"[35m --admindir[39m(B[m (B[0;1m[33m"$raiz/estado"[35m --log[39m(B[m (B[0;1m[33m"$raiz/alternatives.log"(B[0m[32m)[15;3H[39m(B[mcommand(B[0;1m[35m -v[39m(B[m update-alternatives [32m>[39m(B[m/dev/null [32m||[39m(B[m [32m{[39m(B[m (B[0;1m[34mecho[39m(B[m (B[0;1m[33m'Falta update-alternatives (Ubuntu/WSL).'[39m(B[m [32m>&[39m(B[m2[32m;[39m(B[m [32mreturn[39m(B[m 1[32m;[39m(B[m [32m}[16;3Hfor[39m(B[m n [32min[39m(B[m 11 17 21[32m;[39m(B[m [32mdo[17;5H[[(B[0;1m[35m -x[39m(B[m (B[0;1m[33m"$raiz/jdks/jdk-$n/bin/java"[39m(B[m [32m&&(B[0;1m[35m -x[39m(B[m (B[0;1m[33m"$raiz/jdks/jdk-$n/bin/javac"[39m(B[m [32m]][39m(B[m [32m||[39m(B[m [32m{[18;7H(B[0;1m[34mecho[39m(B[m (B[0;1m[33m"Falta JDK $n. Ejecuta: python3 instalar_jdks.py"[39m(B[m [32m>&[39m(B[m2[32m;[39m(B[m [32mreturn[39m(B[m 1[32m;[19;5H}[20;3Hdone[21;3H(B[0;1m[34mmkdir[35m -p[39m(B[m (B[0;1m[33m"$raiz/bin"[39m(B[m (B[0;1m[33m"$raiz/alternatives"[39m(B[m (B[0;1m[33m"$raiz/estado"[39m(B[m [32m||[39m(B[m [32mreturn[39m(B[m 1[22;3H[32mfor[39m(B[m n [32min[39m(B[m 11 17 21[32m;[39m(B[m [32mdo[23;5H[39m(B[mupdate-alternatives (B[0;1m[33m"${opciones[@]}"[35m --quiet --[34minstall[39m(B[m (B[0;1m[33m"$raiz/bin/java"[39m(B[m java [32m\[24;7H(B[0;1m[33m"$raiz/jdks/jdk-$n/bin/java"[39m(B[m (B[0;1m[33m"$n"[35m --slave[39m(B[m (B[0;1m[33m"$raiz/bin/javac"[39m(B[m javac [32m\[25;7H(B[0;1m[33m"$raiz/jdks/jdk-$n/bin/javac"[39m(B[m [32m||[39m(B[m [32mreturn[39m(B[m 1[26;3H[32mdone[27;3H[39m(B[mupdate-alternatives (B[0;1m[33m"${opciones[@]}"[35m --quiet --[34mset[39m(B[m java (B[0;1m[33m"$jdk/bin/java"[39m(B[m [32m||[39m(B[m [32mreturn[39m(B[m 1[28d [36m # La ruta directa mantiene cada terminal coherente con su JAVA_HOME,[2d[39m(B[m[?12l[?25h[?25l[30;16H[15X[30;31H(B[0;7mM-D(B[m DOS Format       [30;61H(B[0;7mM-A(B[m Append[16X[30;93H(B[0;7mB(B[m Backup File[K[31;2H(B[0;7mC(B[m Cancel[16G[15X[31;31H(B[0;7mM-M(B[m Mac Format         [61G(B[0;7mM-P(B[m Prepend[19X[31;91H(B[0;7m^T(B[m Browse[K[29d(B[0;7mFile Name to Write: cambiar_java.sh                                                                                     [29;36H(B[m[?12l[?25h[?25l[29;53H[1K (B[0;7m[ Writing... ](B[m[K[1;119H[29;52H(B[0;7m[ Wrote 55 lines ](B[m[30;16H(B[0;7m^O(B[m Write Out   (B[0;7m^W(B[m Where Is    (B[0;7m^K(B[m Cut[30;61H(B[0;7m^T(B[m Execute     (B[0;7m^C(B[m Location[93G(B[0;7mU(B[m Undo       (B[0;7mM-A(B[m Set Mark[31;2H(B[0;7mX(B[m Exit  [16G(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify     (B[0;7m^/(B[m Go To Line  (B[0;7mM-E(B[m Redo [106G(B[0;7mM-6(B[m Copy[?12l[?25h[2d[?25l[29d[J[31d[?12l[?25h[31;1H[?1049l[23;0;0t[?1l>[?2004l[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ chmod u-x cambiar_java.sh; ls -l cambiar_java.sh
+[?2004l-rw-r--r-- 1 ignacio_marin ignacio_marin 2225 Nov  7 19:04 cambiar_java.sh
+[?2004hlab3$ chmod u+x cambiar_java.sh; ls -l cambiar_java.sh
+[?2004l-rwxr--r-- 1 ignacio_marin ignacio_marin 2225 Nov  7 19:04 cambiar_java.sh
+[?2004hlab3$ ./cambiar_java.sh 11
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+openjdk 11.0.33 2026-10-20
+OpenJDK Runtime Environment Temurin-11.0.33+10 (build 11.0.33+10)
+OpenJDK 64-Bit Server VM Temurin-11.0.33+10 (build 11.0.33+10, mixed mode)
+javac 11.0.33
+Para actualizar también el entorno de tu terminal: source ./cambiar_java.sh 11
+[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ source ./cambiar_java.sh 11
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+openjdk 11.0.33 2026-10-20
+OpenJDK Runtime Environment Temurin-11.0.33+10 (build 11.0.33+10)
+OpenJDK 64-Bit Server VM Temurin-11.0.33+10 (build 11.0.33+10, mixed mode)
+javac 11.0.33
+[?2004hlab3$ command -v java; command -v javac
+[?2004l/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11/bin/java
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11/bin/javac
+[?2004hlab3$ mkdir -p /tmp/lab3-compilados/11; javac -d /tmp/lab3-compilados/11 ejemplo/HolaVersion.java
+[?2004l[?2004hlab3$ java -cp /tmp/lab3-compilados/11 HolaVersion
+[?2004lLaboratorio 3: compilacion y ejecucion correctas
+Java activo: 11.0.33
+java.home: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ source ./cambiar_java.sh 17
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+openjdk 17.0.21 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+javac 17.0.21
+[?2004hlab3$ command -v java; command -v javac
+[?2004l/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin/java
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin/javac
+[?2004hlab3$ mkdir -p /tmp/lab3-compilados/17; javac -d /tmp/lab3-compilados/17 ejemplo/HolaVersion.java
+[?2004l[?2004hlab3$ java -cp /tmp/lab3-compilados/17 HolaVersion
+[?2004lLaboratorio 3: compilacion y ejecucion correctas
+Java activo: 17.0.21
+java.home: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ source ./cambiar_java.sh 21
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+openjdk 21.0.13 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode, sharing)
+javac 21.0.13
+[?2004hlab3$ command -v java; command -v javac
+[?2004l/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/javac
+[?2004hlab3$ mkdir -p /tmp/lab3-compilados/21; javac -d /tmp/lab3-compilados/21 ejemplo/HolaVersion.java
+[?2004l[?2004hlab3$ java -cp /tmp/lab3-compilados/21 HolaVersion
+[?2004lLaboratorio 3: compilacion y ejecucion correctas
+Java activo: 21.0.13
+java.home: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ update-alternatives --altdir "$B/alternatives" --admindir "$B/estado" --display java
+[?2004ljava - manual mode
+  link best version is /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java
+  link currently points to /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java
+  link java is /home/ignacio_marin/.local/share/laboratorioTres/bin/java
+  slave javac is /home/ignacio_marin/.local/share/laboratorioTres/bin/javac
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11/bin/java - priority 11
+  slave javac: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11/bin/javac
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin/java - priority 17
+  slave javac: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin/javac
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java - priority 21
+  slave javac: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/javac
+[?2004hlab3$ readlink -f "$B/bin/java"; readlink -f "$B/bin/javac"
+[?2004l/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/javac
+[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ source ./cambiar_java.sh 17
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+openjdk 17.0.21 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+javac 17.0.21
+[?2004hlab3$ printf "JAVA_HOME=%s\nPrimer PATH=%s\n" "$JAVA_HOME" "${PATH%%:*}"
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+Primer PATH=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin
+[?2004hlab3$ DEMO_LOCAL="mensaje del laboratorio"
+[?2004l[?2004hlab3$ bash -c 'printf "Hijo sin export: %s\n" "${DEMO_LOCAL:-no heredada}"'
+[?2004lHijo sin export: no heredada
+[?2004hlab3$ export DEMO_LOCAL
+[?2004l[?2004hlab3$ bash -c 'printf "Hijo con export: %s\n" "$DEMO_LOCAL"; printf "JAVA_HOME heredado: %s\n" "$JAVA_HOME"'
+[?2004lHijo con export: mensaje del laboratorio
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ source ./cambiar_java.sh 11
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+openjdk 11.0.33 2026-10-20
+OpenJDK Runtime Environment Temurin-11.0.33+10 (build 11.0.33+10)
+OpenJDK 64-Bit Server VM Temurin-11.0.33+10 (build 11.0.33+10, mixed mode)
+javac 11.0.33
+[?2004hlab3$ bash ./cambiar_java.sh 21
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+openjdk 21.0.13 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode, sharing)
+javac 21.0.13
+Para actualizar también el entorno de tu terminal: source ./cambiar_java.sh 21
+[?2004hlab3$ printf "JAVA_HOME en el padre: %s\n" "$JAVA_HOME"; java --version | head -n 1
+[?2004lJAVA_HOME en el padre: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+openjdk 11.0.33 2026-10-20
+[?2004hlab3$ source ./cambiar_java.sh 17
+[?2004lJAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+openjdk 17.0.21 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+javac 17.0.21
+[?2004hlab3$ clear
+[?2004l[H[2J[3J[?2004hlab3$ source ./cambiar_java.sh 99; echo "Código de salida: $?"
+[?2004lUso: source ./cambiar_java.sh 11|17|21
+Código de salida: 2
+[?2004hlab3$ source ./cambiar_java.sh; echo "Código de salida: $?"
+[?2004lUso: source ./cambiar_java.sh 11|17|21
+Código de salida: 2
+[?2004hlab3$ echo "La terminal sigue funcionando"
+[?2004lLa terminal sigue funcionando
+[?2004hlab3$ 

@@ -1,0 +1,18 @@
+PID=1335, modo=chunks, archivo=/home/ignacio_marin/.local/share/laboratorio4/datos_originales/ventas_50gb.csv, filas_limitadas=todas
+
+Top 10 por region y categoria (importe acumulado):
+region     categoria  
+Norte      Servicios      4.034146e+11
+Occidente  Alimentos      4.034104e+11
+Pacifico   Alimentos      4.033353e+11
+Caribe     Libros         4.032878e+11
+Central    Salud          4.032747e+11
+           Electronica    4.032283e+11
+Pacifico   Electronica    4.031402e+11
+Central    Alimentos      4.030594e+11
+Occidente  Electronica    4.029579e+11
+Pacifico   Libros         4.028727e+11
+
+Filas procesadas: 1,143,817,442
+Duración: 899.30 s
+RSS máximo del proceso: 94.1 MiB

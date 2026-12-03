@@ -1,0 +1,31 @@
+lab3$ source ./cambiar_java.sh 17
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+openjdk 17.0.21 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+javac 17.0.21
+lab3$ command -v java; command -v javac
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin/java
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin/javac
+lab3$ mkdir -p /tmp/lab3-compilados/17; javac -d /tmp/lab3-compilados/17 ejemplo/HolaVersion.java
+lab3$ java -cp /tmp/lab3-compilados/17 HolaVersion
+Laboratorio 3: compilacion y ejecucion correctas
+Java activo: 17.0.21
+java.home: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+lab3$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,16 @@
+Estrategia: first; tamaños KB: [120, 300, 200, 500]
+('crear', 'X', 501): Proceso rechazado: supera la partición de mayor tamaño.
+Partición   Tamaño KB Estado    Proceso           No utilizada KB
+1                 120 Libre     -                             120
+2                 300 Libre     -                             300
+3                 200 Libre     -                             200
+4                 500 Libre     -                             500
+No utilizada: fragmentación interna si está ocupada; capacidad si está libre.
+Cola de espera: vacía
+Memoria total: 1120 KB
+Memoria utilizada por procesos: 0 KB
+Memoria libre: 1120 KB
+Fragmentación interna: 0 KB
+Utilización efectiva: 0.00%
+Procesos en espera: 0
+Comprobación: 1120 = 0 + 0 + 1120 KB

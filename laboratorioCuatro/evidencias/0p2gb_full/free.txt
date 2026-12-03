@@ -1,0 +1,15 @@
+
+2026-11-27T16:18:15.606784+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       624Mi        22Gi       3.4Mi       684Mi        22Gi
+Swap:          6.0Gi          0B       6.0Gi
+
+2026-11-27T16:18:25.621573+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       613Mi        22Gi       3.5Mi       685Mi        22Gi
+Swap:          6.0Gi          0B       6.0Gi
+
+2026-11-27T16:18:35.629419+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       625Mi        22Gi       3.5Mi       685Mi        22Gi
+Swap:          6.0Gi          0B       6.0Gi

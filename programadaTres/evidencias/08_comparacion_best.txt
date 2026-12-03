@@ -1,0 +1,48 @@
+Estrategia: best; tamaños KB: [120, 300, 200, 500]
+('crear', 'P1', 180): en memoria; partición 3
+Partición   Tamaño KB Estado    Proceso           No utilizada KB
+1                 120 Libre     -                             120
+2                 300 Libre     -                             300
+3                 200 Ocupada   P1                             20
+4                 500 Libre     -                             500
+No utilizada: fragmentación interna si está ocupada; capacidad si está libre.
+Cola de espera: vacía
+Memoria total: 1120 KB
+Memoria utilizada por procesos: 180 KB
+Memoria libre: 920 KB
+Fragmentación interna: 20 KB
+Utilización efectiva: 16.07%
+Procesos en espera: 0
+Comprobación: 1120 = 180 + 20 + 920 KB
+
+('crear', 'P2', 110): en memoria; partición 1
+Partición   Tamaño KB Estado    Proceso           No utilizada KB
+1                 120 Ocupada   P2                             10
+2                 300 Libre     -                             300
+3                 200 Ocupada   P1                             20
+4                 500 Libre     -                             500
+No utilizada: fragmentación interna si está ocupada; capacidad si está libre.
+Cola de espera: vacía
+Memoria total: 1120 KB
+Memoria utilizada por procesos: 290 KB
+Memoria libre: 800 KB
+Fragmentación interna: 30 KB
+Utilización efectiva: 25.89%
+Procesos en espera: 0
+Comprobación: 1120 = 290 + 30 + 800 KB
+
+('crear', 'P3', 250): en memoria; partición 2
+Partición   Tamaño KB Estado    Proceso           No utilizada KB
+1                 120 Ocupada   P2                             10
+2                 300 Ocupada   P3                             50
+3                 200 Ocupada   P1                             20
+4                 500 Libre     -                             500
+No utilizada: fragmentación interna si está ocupada; capacidad si está libre.
+Cola de espera: vacía
+Memoria total: 1120 KB
+Memoria utilizada por procesos: 540 KB
+Memoria libre: 500 KB
+Fragmentación interna: 80 KB
+Utilización efectiva: 48.21%
+Procesos en espera: 0
+Comprobación: 1120 = 540 + 80 + 500 KB

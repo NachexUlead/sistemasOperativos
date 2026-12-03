@@ -1,0 +1,29 @@
+PID=463 modo=chunks archivo=/home/ignacio_marin/.local/share/laboratorio4/datos/ventas_5gb.csv
+Filas procesadas: 27500000
+Filas procesadas: 61900000
+Filas procesadas: 98200000
+Filas procesadas: 136000000
+Filas procesadas: 184300000
+{
+  "mode": "chunks",
+  "input": "/home/ignacio_marin/.local/share/laboratorio4/datos/ventas_5gb.csv",
+  "bytes": 5000000013,
+  "chunk_size": 100000,
+  "pid": 463,
+  "elapsed_s": 51.705618082,
+  "max_rss_kib": 88692,
+  "utc": "2026-11-27T16:13:18.994599+00:00",
+  "rows": 192307691,
+  "units": 961527723,
+  "revenue_centavos": 4795752626051,
+  "revenue_by_region": {
+    "0": 599205843840,
+    "1": 599510936057,
+    "2": 599623671666,
+    "3": 599543999880,
+    "4": 599177651116,
+    "5": 599501144732,
+    "6": 599632389108,
+    "7": 599556989652
+  }
+}

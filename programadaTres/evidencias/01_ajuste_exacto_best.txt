@@ -1,0 +1,16 @@
+Estrategia: best; tamaños KB: [120, 300, 200, 500]
+('crear', 'P', 120): en memoria; partición 1
+Partición   Tamaño KB Estado    Proceso           No utilizada KB
+1                 120 Ocupada   P                               0
+2                 300 Libre     -                             300
+3                 200 Libre     -                             200
+4                 500 Libre     -                             500
+No utilizada: fragmentación interna si está ocupada; capacidad si está libre.
+Cola de espera: vacía
+Memoria total: 1120 KB
+Memoria utilizada por procesos: 120 KB
+Memoria libre: 1000 KB
+Fragmentación interna: 0 KB
+Utilización efectiva: 10.71%
+Procesos en espera: 0
+Comprobación: 1120 = 120 + 0 + 1000 KB

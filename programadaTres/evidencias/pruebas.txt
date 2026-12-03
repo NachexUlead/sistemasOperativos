@@ -1,0 +1,21 @@
+test_best_can_have_higher_total_fragmentation (test_memory.AdditionalChecks.test_best_can_have_higher_total_fragmentation) ... ok
+test_best_tie_by_numeric_id_first_by_definition (test_memory.AdditionalChecks.test_best_tie_by_numeric_id_first_by_definition) ... ok
+test_invalid_configuration_is_atomic (test_memory.AdditionalChecks.test_invalid_configuration_is_atomic) ... ok
+test_locked_configuration_and_reset (test_memory.AdditionalChecks.test_locked_configuration_and_reset) ... ok
+test_menu_end_to_end_and_invalid_input (test_memory.AdditionalChecks.test_menu_end_to_end_and_invalid_input) ... ok
+test_preconditions_identifiers_sizes_and_finish (test_memory.AdditionalChecks.test_preconditions_identifiers_sizes_and_finish) ... ok
+test_randomized_conservation_and_residency (test_memory.AdditionalChecks.test_randomized_conservation_and_residency) ... ok
+test_skip_blocked_waiter_preserves_order (test_memory.AdditionalChecks.test_skip_blocked_waiter_preserves_order) ... ok
+test_01_exact_fit (test_memory.RequiredScenarios.test_01_exact_fit) ... ok
+test_02_multiple_candidates (test_memory.RequiredScenarios.test_02_multiple_candidates) ... ok
+test_03_no_suitable_free_partition (test_memory.RequiredScenarios.test_03_no_suitable_free_partition) ... ok
+test_04_oversized_rejected (test_memory.RequiredScenarios.test_04_oversized_rejected) ... ok
+test_05_all_occupied (test_memory.RequiredScenarios.test_05_all_occupied) ... ok
+test_06_release_admits_waiter (test_memory.RequiredScenarios.test_06_release_admits_waiter) ... ok
+test_07_sufficient_total_not_individual (test_memory.RequiredScenarios.test_07_sufficient_total_not_individual) ... ok
+test_08_pdf_comparison (test_memory.RequiredScenarios.test_08_pdf_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.091s
+
+OK

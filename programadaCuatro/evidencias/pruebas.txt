@@ -1,0 +1,16 @@
+test_blocked_process_can_retry_while_still_busy (test_impresora.PrinterTests.test_blocked_process_can_retry_while_still_busy) ... ok
+test_blocking_example_manual_retry_and_counters (test_impresora.PrinterTests.test_blocking_example_manual_retry_and_counters) ... ok
+test_creation_unique_ids_and_initial_state (test_impresora.PrinterTests.test_creation_unique_ids_and_initial_state) ... ok
+test_exclusive_resource_and_queue_invariants_over_event_sequences (test_impresora.PrinterTests.test_exclusive_resource_and_queue_invariants_over_event_sequences) ... ok
+test_fifo_example_automatic_assignments_not_new_requests (test_impresora.PrinterTests.test_fifo_example_automatic_assignments_not_new_requests) ... ok
+test_invalid_menu_eof_and_interrupt_keep_statistics (test_impresora.PrinterTests.test_invalid_menu_eof_and_interrupt_keep_statistics) ... ok
+test_invalid_operations_do_not_change_system_or_counters (test_impresora.PrinterTests.test_invalid_operations_do_not_change_system_or_counters) ... ok
+test_menu_both_modes_and_statistics_on_exit (test_impresora.PrinterTests.test_menu_both_modes_and_statistics_on_exit) ... ok
+test_mode_cannot_be_changed_through_public_property (test_impresora.PrinterTests.test_mode_cannot_be_changed_through_public_property) ... ok
+test_no_manual_retry_means_no_later_assignment (test_impresora.PrinterTests.test_no_manual_retry_means_no_later_assignment) ... ok
+test_reuse_after_release_and_case_normalization (test_impresora.PrinterTests.test_reuse_after_release_and_case_normalization) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.225s
+
+OK

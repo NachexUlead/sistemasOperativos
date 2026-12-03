@@ -1,0 +1,31 @@
+lab3$ source ./cambiar_java.sh 21
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+openjdk 21.0.13 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode, sharing)
+javac 21.0.13
+lab3$ command -v java; command -v javac
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/javac
+lab3$ mkdir -p /tmp/lab3-compilados/21; javac -d /tmp/lab3-compilados/21 ejemplo/HolaVersion.java
+lab3$ java -cp /tmp/lab3-compilados/21 HolaVersion
+Laboratorio 3: compilacion y ejecucion correctas
+Java activo: 21.0.13
+java.home: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+lab3$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

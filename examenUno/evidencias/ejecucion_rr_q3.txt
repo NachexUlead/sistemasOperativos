@@ -1,0 +1,26 @@
+
+RESULTADO MINIOS
+Política: Round Robin (quantum = 3)
+=================================================================
+Proceso  Llegada  Duración  Inicio  Fin  Espera  Retorno  Respuesta  Expropiaciones
+P1       0        5         0       11   6       11       0          1             
+P2       2        3         3       6    1       4        1          0             
+P3       3        8         6       18   7       15       3          1             
+P4       6        2         11      13   5       7        5          0             
+
+Procesos ejecutados: 4
+Tiempo total: 18
+Espera promedio: 4.75
+Retorno promedio: 9.25
+Respuesta promedio: 2.25
+Mayor espera: P3 (7)
+Menor espera: P2 (1)
+Utilización del CPU: 100.0%
+Cambios de contexto: 5
+
+COMPARACIÓN DE POLÍTICAS
+Política  Quantum  Espera  Retorno  Respuesta  Cambios  CPU   
+FIFO      —        4.50    9.00     4.50       3        100.0%
+RR        3        4.75    9.25     2.25       5        100.0%
+
+Archivos generados: /tmp/entrega_examen_uno/examenUno/evidencias/rr_q3/resultados.csv y /tmp/entrega_examen_uno/examenUno/evidencias/rr_q3/eventos.txt

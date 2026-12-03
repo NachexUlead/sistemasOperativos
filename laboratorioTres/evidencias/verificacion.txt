@@ -1,0 +1,48 @@
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+openjdk 11.0.33 2026-10-20
+OpenJDK Runtime Environment Temurin-11.0.33+10 (build 11.0.33+10)
+OpenJDK 64-Bit Server VM Temurin-11.0.33+10 (build 11.0.33+10, mixed mode)
+javac 11.0.33
+Laboratorio 3: compilacion y ejecucion correctas
+Java activo: 11.0.33
+java.home: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11
+OK: selección, compilación y ejecución con Java 11
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+openjdk 17.0.21 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+javac 17.0.21
+Laboratorio 3: compilacion y ejecucion correctas
+Java activo: 17.0.21
+java.home: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+OK: selección, compilación y ejecución con Java 17
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+openjdk 21.0.13 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode, sharing)
+javac 21.0.13
+Laboratorio 3: compilacion y ejecucion correctas
+Java activo: 21.0.13
+java.home: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21
+OK: selección, compilación y ejecución con Java 21
+Uso: source ./cambiar_java.sh 11|17|21
+Uso: source ./cambiar_java.sh 11|17|21
+Uso: source ./cambiar_java.sh 11|17|21
+Uso: source ./cambiar_java.sh 11|17|21
+Uso: source ./cambiar_java.sh 11|17|21
+OK: argumentos inválidos rechazados sin alterar el entorno
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+openjdk 17.0.21 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+javac 17.0.21
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+openjdk 17.0.21 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+javac 17.0.21
+OK: los cambios repetidos no duplican rutas en PATH
+TODAS LAS PRUEBAS PASARON

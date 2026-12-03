@@ -1,0 +1,81 @@
+$ grep -c ERROR app.log; grep -c '\[ERROR\]' app.log
+78
+78
+
+$ grep -v '\[DEBUG\]' app.log > salidas/sin_debug.txt; wc -l salidas/sin_debug.txt
+443 salidas/sin_debug.txt
+
+$ for n in DEBUG INFO WARN ERROR CRITICAL; do echo "$n: $(grep -c "\[$n\]" app.log)"; done > salidas/conteo_niveles.txt; cat salidas/conteo_niveles.txt
+DEBUG: 57
+INFO: 257
+WARN: 89
+ERROR: 78
+CRITICAL: 19
+
+$ grep 'Login fallido' app.log | grep -oE '[0-9]+(\.[0-9]+){3}' | sort | uniq -c | sort -rn > salidas/ips_sospechosas.txt; cat salidas/ips_sospechosas.txt
+      7 45.33.12.9
+      7 201.204.33.8
+      4 186.15.70.120
+      2 10.0.0.17
+      1 192.168.1.10
+      1 10.0.0.5
+
+$ grep '\[ERROR\]' app.log | awk '{print $4}' | cut -d'[' -f1 | sort | uniq -c | sort -rn > salidas/errores_por_servicio.txt; cat salidas/errores_por_servicio.txt
+     17 reportes
+     17 pagos
+     12 auth
+     12 api-gateway
+     10 inventario
+     10 correo
+
+$ grep -E '\[(ERROR|CRITICAL)\]' app.log | awk '{print $4}' | cut -d'[' -f1 | sort | uniq -c | sort -rn > salidas/alertas_por_servicio.txt; cat salidas/alertas_por_servicio.txt
+     21 pagos
+     19 reportes
+     17 api-gateway
+     16 auth
+     14 inventario
+     10 correo
+
+$ grep -n -B 2 '\[CRITICAL\]' app.log > salidas/criticos_contexto.txt; head -n 28 salidas/criticos_contexto.txt
+56-2026-11-02 07:36:01 [INFO] auth[5136]: Reporte mensual generado en 472 ms
+57-2026-11-02 07:36:06 [DEBUG] pagos[2940]: Payload recibido de 79571 bytes
+58:2026-11-02 07:36:11 [CRITICAL] inventario[1986]: Intentos de acceso masivos detectados desde 45.33.12.9
+--
+105-2026-11-02 07:38:39 [ERROR] pagos[9095]: Pago #8354 rechazado: fondos insuficientes
+106-2026-11-02 07:38:42 [WARN] inventario[1920]: Reintento 2/3 conectando a la base de datos
+107:2026-11-02 07:38:45 [CRITICAL] auth[9307]: Base de datos fuera de línea
+108-2026-11-02 07:38:51 [ERROR] inventario[2381]: NullPointerException en pagos.procesar()
+109:2026-11-02 07:38:53 [CRITICAL] api-gateway[7697]: Base de datos fuera de línea
+--
+129-2026-11-02 07:39:54 [INFO] correo[1530]: Correo enviado a fabian@ejemplo.com
+130-2026-11-02 07:39:57 [INFO] pagos[2858]: Usuario admin inició sesión desde 186.15.70.120
+131:2026-11-02 07:39:59 [CRITICAL] inventario[9047]: Servicio inventario no responde
+--
+207-2026-11-02 07:43:33 [INFO] reportes[8272]: Reporte mensual generado en 690 ms
+208-2026-11-02 07:43:35 [WARN] correo[9115]: Tiempo de respuesta alto: 2350 ms en /static/logo.png
+209:2026-11-02 07:43:38 [CRITICAL] auth[5055]: Base de datos fuera de línea
+--
+214-2026-11-02 07:43:54 [INFO] reportes[6869]: Usuario diego inició sesión desde 186.15.70.120
+215-2026-11-02 07:43:56 [INFO] correo[8951]: Pedido #1793 creado correctamente
+216:2026-11-02 07:43:59 [CRITICAL] api-gateway[4314]: Intentos de acceso masivos detectados desde 45.33.12.9
+--
+224-2026-11-02 07:44:17 [DEBUG] api-gateway[9300]: Cache hit para clave user:9209
+225-2026-11-02 07:44:19 [INFO] correo[4329]: Usuario root cerró sesión
+226:2026-11-02 07:44:21 [CRITICAL] auth[8428]: Intentos de acceso masivos detectados desde 186.15.70.120
+227-2026-11-02 07:44:24 [WARN] correo[5247]: Uso de memoria al 78%
+228:2026-11-02 07:44:26 [CRITICAL] reportes[2262]: Base de datos fuera de línea
+--
+
+$ ls salidas/
+alertas_por_servicio.txt
+conteo_niveles.txt
+criticos_contexto.txt
+errores.txt
+errores_por_servicio.txt
+fallos.txt
+ips_sospechosas.txt
+lectura_less.txt
+lineas250_260_head_tail.txt
+lineas250_260_sed.txt
+logins.txt
+sin_debug.txt

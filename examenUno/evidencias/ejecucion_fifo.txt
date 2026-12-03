@@ -1,0 +1,21 @@
+
+RESULTADO MINIOS
+Política: FIFO
+=================================================================
+Proceso  Llegada  Duración  Inicio  Fin  Espera  Retorno  Respuesta  Expropiaciones
+P1       0        5         0       5    0       5        0          0             
+P2       2        3         5       8    3       6        3          0             
+P3       3        8         8       16   5       13       5          0             
+P4       6        2         16      18   10      12       10         0             
+
+Procesos ejecutados: 4
+Tiempo total: 18
+Espera promedio: 4.50
+Retorno promedio: 9.00
+Respuesta promedio: 4.50
+Mayor espera: P4 (10)
+Menor espera: P1 (0)
+Utilización del CPU: 100.0%
+Cambios de contexto: 3
+
+Archivos generados: /tmp/entrega_examen_uno/examenUno/evidencias/fifo/resultados.csv y /tmp/entrega_examen_uno/examenUno/evidencias/fifo/eventos.txt

@@ -1,0 +1,55 @@
+$ wc -l app.log
+500 app.log
+
+$ head -n 5 app.log
+2026-11-02 07:33:17 [DEBUG] inventario[5012]: Consulta SQL ejecutada en 576 ms
+2026-11-02 07:33:18 [INFO] auth[4257]: Health check OK
+2026-11-02 07:33:22 [INFO] pagos[4527]: Pedido #2519 creado correctamente
+2026-11-02 07:33:25 [DEBUG] api-gateway[2291]: Payload recibido de 75774 bytes
+2026-11-02 07:33:30 [WARN] api-gateway[5554]: Token próximo a expirar para fabian
+
+$ tail -n 5 app.log
+2026-11-02 07:58:14 [WARN] auth[1361]: Uso de memoria al 90%
+2026-11-02 07:58:17 [ERROR] correo[9986]: Pago #5982 rechazado: fondos insuficientes
+2026-11-02 07:58:23 [ERROR] auth[3430]: Timeout conectando a db-primaria:5432
+2026-11-02 07:58:27 [ERROR] pagos[3641]: Login fallido para usuario root desde 45.33.12.9
+2026-11-02 07:58:30 [DEBUG] inventario[6633]: Consulta SQL ejecutada en 1532 ms
+
+$ tail -n +495 app.log
+2026-11-02 07:58:11 [ERROR] api-gateway[3465]: Login fallido para usuario gaby desde 45.33.12.9
+2026-11-02 07:58:14 [WARN] auth[1361]: Uso de memoria al 90%
+2026-11-02 07:58:17 [ERROR] correo[9986]: Pago #5982 rechazado: fondos insuficientes
+2026-11-02 07:58:23 [ERROR] auth[3430]: Timeout conectando a db-primaria:5432
+2026-11-02 07:58:27 [ERROR] pagos[3641]: Login fallido para usuario root desde 45.33.12.9
+2026-11-02 07:58:30 [DEBUG] inventario[6633]: Consulta SQL ejecutada en 1532 ms
+
+$ sed -n '100,110p' app.log
+2026-11-02 07:38:27 [DEBUG] pagos[5938]: Consulta SQL ejecutada en 3148 ms
+2026-11-02 07:38:28 [WARN] reportes[4770]: Reintento 2/3 conectando a la base de datos
+2026-11-02 07:38:31 [WARN] reportes[7843]: Reintento 3/3 conectando a la base de datos
+2026-11-02 07:38:32 [ERROR] pagos[8138]: NullPointerException en auth.procesar()
+2026-11-02 07:38:35 [INFO] correo[4176]: Pedido #3419 creado correctamente
+2026-11-02 07:38:39 [ERROR] pagos[9095]: Pago #8354 rechazado: fondos insuficientes
+2026-11-02 07:38:42 [WARN] inventario[1920]: Reintento 2/3 conectando a la base de datos
+2026-11-02 07:38:45 [CRITICAL] auth[9307]: Base de datos fuera de línea
+2026-11-02 07:38:51 [ERROR] inventario[2381]: NullPointerException en pagos.procesar()
+2026-11-02 07:38:53 [CRITICAL] api-gateway[7697]: Base de datos fuera de línea
+2026-11-02 07:38:55 [ERROR] reportes[3463]: Timeout conectando a db-primaria:5432
+
+$ head -n 110 app.log | tail -n 11
+2026-11-02 07:38:27 [DEBUG] pagos[5938]: Consulta SQL ejecutada en 3148 ms
+2026-11-02 07:38:28 [WARN] reportes[4770]: Reintento 2/3 conectando a la base de datos
+2026-11-02 07:38:31 [WARN] reportes[7843]: Reintento 3/3 conectando a la base de datos
+2026-11-02 07:38:32 [ERROR] pagos[8138]: NullPointerException en auth.procesar()
+2026-11-02 07:38:35 [INFO] correo[4176]: Pedido #3419 creado correctamente
+2026-11-02 07:38:39 [ERROR] pagos[9095]: Pago #8354 rechazado: fondos insuficientes
+2026-11-02 07:38:42 [WARN] inventario[1920]: Reintento 2/3 conectando a la base de datos
+2026-11-02 07:38:45 [CRITICAL] auth[9307]: Base de datos fuera de línea
+2026-11-02 07:38:51 [ERROR] inventario[2381]: NullPointerException en pagos.procesar()
+2026-11-02 07:38:53 [CRITICAL] api-gateway[7697]: Base de datos fuera de línea
+2026-11-02 07:38:55 [ERROR] reportes[3463]: Timeout conectando a db-primaria:5432
+
+$ LESS=FRX less app.log > salidas/lectura_less.txt; head -n 3 salidas/lectura_less.txt
+2026-11-02 07:33:17 [DEBUG] inventario[5012]: Consulta SQL ejecutada en 576 ms
+2026-11-02 07:33:18 [INFO] auth[4257]: Health check OK
+2026-11-02 07:33:22 [INFO] pagos[4527]: Pedido #2519 creado correctamente

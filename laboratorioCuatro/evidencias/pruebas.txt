@@ -1,0 +1,9 @@
+test_analyzer_rejects_invalid_chunk_size (test_originales.OriginalScriptTests.test_analyzer_rejects_invalid_chunk_size) ... ok
+test_control_full_and_chunks_equal_all_42_groups (test_originales.OriginalScriptTests.test_control_full_and_chunks_equal_all_42_groups) ... ok
+test_generator_rejects_invalid_size_and_existing_file (test_originales.OriginalScriptTests.test_generator_rejects_invalid_size_and_existing_file) ... ok
+test_originals_are_unchanged (test_originales.OriginalScriptTests.test_originals_are_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.434s
+
+OK

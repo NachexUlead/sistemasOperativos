@@ -1,0 +1,148 @@
+=== SIMULADOR DE IMPRESORA 3D ===
+
+Seleccione el modo de administración:
+
+1. BLOQUEO (sin cola)
+2. COLA DE ESPERA (FIFO)
+
+Seleccione una opción: 
+Modo seleccionado: BLOQUEO
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso P1 creado en estado LISTO.
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso P2 creado en estado LISTO.
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso P3 creado en estado LISTO.
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso que solicita la impresora: P1 solicita impresora -> ASIGNADA
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso que solicita la impresora: P2 solicita impresora -> BLOQUEADO
+Solicitud rechazada. Debe reintentar manualmente con la opción 2.
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso que solicita la impresora: P3 solicita impresora -> BLOQUEADO
+Solicitud rechazada. Debe reintentar manualmente con la opción 2.
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Modo: BLOQUEO
+Impresora: P1
+Cola FIFO: []
+Procesos bloqueados: P2, P3
+
+Proceso      Estado
+P1           USANDO
+P2           BLOQUEADO
+P3           BLOQUEADO
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso que libera la impresora: P1 libera impresora.
+Impresora: LIBRE
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Modo: BLOQUEO
+Impresora: LIBRE
+Cola FIFO: []
+Procesos bloqueados: P2, P3
+
+Proceso      Estado
+P1           LISTO
+P2           BLOQUEADO
+P3           BLOQUEADO
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso que solicita la impresora: P3 solicita impresora -> ASIGNADA
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso que libera la impresora: P3 libera impresora.
+Impresora: LIBRE
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso que solicita la impresora: P2 solicita impresora -> ASIGNADA
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Proceso que libera la impresora: P2 libera impresora.
+Impresora: LIBRE
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: Modo: BLOQUEO
+Impresora: LIBRE
+Cola FIFO: []
+Procesos bloqueados: ninguno
+
+Proceso      Estado
+P1           LISTO
+P2           LISTO
+P3           LISTO
+
+1. Crear un proceso
+2. Solicitar impresora
+3. Liberar impresora
+4. Mostrar estado del sistema
+5. Salir
+Seleccione una opción: 
+=== RESULTADOS FINALES ===
+Solicitudes totales: 5
+Solicitudes sin asignación inmediata: 2
+Asignaciones exitosas: 3
+Simulación terminada.

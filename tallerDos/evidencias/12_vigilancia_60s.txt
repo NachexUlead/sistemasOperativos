@@ -1,0 +1,14 @@
+CENTINELA DE LOGS | 60s | patrón: Login fallido
+2026-11-02 07:59:54 [ERROR] inventario[4923]: Login fallido para usuario hugo desde 186.15.70.120
+2026-11-02 08:00:02 [ERROR] pagos[3662]: Login fallido para usuario carla desde 186.15.70.120
+2026-11-02 08:00:11 [ERROR] pagos[9042]: Login fallido para usuario elena desde 10.0.0.5
+2026-11-02 08:00:12 [ERROR] reportes[9022]: Login fallido para usuario fabian desde 201.204.33.8
+2026-11-02 08:00:13 [ERROR] reportes[5837]: Login fallido para usuario ana desde 10.0.0.17
+2026-11-02 08:00:13 [ERROR] reportes[3153]: Login fallido para usuario gaby desde 186.15.70.120
+2026-11-02 08:00:13 [ERROR] api-gateway[6992]: Login fallido para usuario elena desde 45.33.12.9
+2026-11-02 08:00:14 [ERROR] auth[1422]: Login fallido para usuario root desde 45.33.12.9
+2026-11-02 08:00:38 [ERROR] reportes[3390]: Login fallido para usuario carla desde 186.15.70.120
+2026-11-02 08:00:39 [ERROR] pagos[2753]: Login fallido para usuario diego desde 45.33.12.9
+2026-11-02 08:00:40 [ERROR] reportes[7227]: Login fallido para usuario bruno desde 186.15.70.120
+Captura guardada en: capturas/captura_20261102_075949_77ypli.txt
+Líneas capturadas: 11

@@ -1,0 +1,20 @@
+CENTINELA DE LOGS | observar, contar, explicar
+===== REPORTE DE vivo/web.log =====
+Generado: 2026-11-02 08:00:53 CST
+Líneas totales: 39
+Umbral: 2
+Eventos de alerta: 4
+Códigos HTTP (cantidad / código):
+     17 200
+      7 304
+      6 201
+      3 301
+      2 404
+      2 500
+      1 502
+      1 503
+Top 5 IPs con respuestas 5xx:
+      1 186.15.70.120
+      1 192.168.1.10
+      1 192.168.1.22
+      1 201.204.33.8

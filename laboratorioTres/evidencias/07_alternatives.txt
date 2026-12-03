@@ -1,0 +1,31 @@
+lab3$ update-alternatives --altdir "$B/alternatives" --admindir "$B/estado" --display java
+java - manual mode
+  link best version is /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java
+  link currently points to /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java
+  link java is /home/ignacio_marin/.local/share/laboratorioTres/bin/java
+  slave javac is /home/ignacio_marin/.local/share/laboratorioTres/bin/javac
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11/bin/java - priority 11
+  slave javac: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-11/bin/javac
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin/java - priority 17
+  slave javac: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin/javac
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java - priority 21
+  slave javac: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/javac
+lab3$ readlink -f "$B/bin/java"; readlink -f "$B/bin/javac"
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/java
+/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-21/bin/javac
+lab3$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

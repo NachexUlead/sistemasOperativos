@@ -1,0 +1,46 @@
+{
+  "first_part_words": 107,
+  "technical_part_words": 1446,
+  "first_part_height_points": 240,
+  "technical_part_height_points": 2760,
+  "usable_page_height_points": 636,
+  "first_part_within_half_page": true,
+  "technical_part_at_least_one_and_half_pages": true,
+  "pdf_pages": 5,
+  "technical_section_starts": {
+    "page": 1,
+    "y": 341.47198486328125
+  },
+  "pages": [
+    {
+      "page": 1,
+      "characters": 2049,
+      "first": "1\nDel encendido de la computadora al cierre de un programa\nLo que comprendía antes del curso\nAntes del curso, desde una perspectiva de desar",
+      "last": "nado en disco\npasa a tener una instancia activa, con identificador, contexto de seguridad, espacio de\ndirecciones, recursos abiertos y al menos un hilo. El cargador prepara el código, las bibliotecas\n"
+    },
+    {
+      "page": 2,
+      "characters": 2155,
+      "first": "2\ny los datos iniciales. No necesariamente copia todo a RAM de una vez: parte puede\nincorporarse por demanda.\nEl entorno de ejecución tambié",
+      "last": "so no implica que\nWindows reserve una partición de ese tipo para cada aplicación. Con paginación, distintas\npáginas pueden ocupar marcos separados; en segmentación pura se consideran regiones lógicas\n"
+    },
+    {
+      "page": 3,
+      "characters": 2146,
+      "first": "3\nde tamaño variable. Estas diferencias explican por qué disponer de memoria total suficiente no\nsiempre garantiza satisfacer cualquier soli",
+      "last": "ser planificado,\nsin recibir CPU de inmediato. La impresora compartida de la última tarea mostró cómo una\ncola conserva solicitudes y permite reasignar el recurso al liberarlo. El modo de rechazo con\n"
+    },
+    {
+      "page": 4,
+      "characters": 2111,
+      "first": "4\nreintento manual era una simplificación didáctica, no la definición general de bloqueo en un\nsistema real. Mutex, semáforos y colas ayudan",
+      "last": " enlace\ncorrespondiente.\nLa CPU prepara buffers y los drivers coordinan la tarjeta de red; según el hardware, el\nacceso directo a memoria (DMA) permite transferir datos sin que la CPU copie cada byte\n"
+    },
+    {
+      "page": 5,
+      "characters": 2032,
+      "first": "5\nindividualmente. La recepción y las notificaciones del dispositivo activan el procesamiento de\nla pila. TCP maneja secuencias, retransmisi",
+      "last": "arrollador junior, comprender ese\nrecorrido ayuda a interpretar errores, tiempos de espera y consumo de recursos, y a diseñar\nprogramas que utilicen correctamente los servicios del sistema operativo.\n"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+2026-11-02 07:43:16 [INFO] api-gateway[4798]: Reporte mensual generado en 2584 ms
+2026-11-02 07:43:20 [INFO] reportes[4519]: Usuario bruno cerró sesión
+2026-11-02 07:43:22 [WARN] correo[6134]: Token próximo a expirar para bruno
+2026-11-02 07:43:26 [INFO] correo[2388]: Health check OK
+2026-11-02 07:43:29 [INFO] pagos[7286]: Reporte mensual generado en 765 ms
+2026-11-02 07:43:30 [WARN] correo[1878]: Reintento 3/3 conectando a la base de datos
+2026-11-02 07:43:33 [INFO] reportes[8272]: Reporte mensual generado en 690 ms
+2026-11-02 07:43:35 [WARN] correo[9115]: Tiempo de respuesta alto: 2350 ms en /static/logo.png
+2026-11-02 07:43:38 [CRITICAL] auth[5055]: Base de datos fuera de línea
+2026-11-02 07:43:39 [INFO] reportes[6744]: Health check OK
+2026-11-02 07:43:42 [INFO] correo[3758]: Pedido #5794 creado correctamente
+2026-11-02 07:43:47 [WARN] pagos[3174]: Uso de memoria al 90%
+2026-11-02 07:43:50 [INFO] reportes[2525]: Reporte mensual generado en 2116 ms
+2026-11-02 07:43:54 [INFO] reportes[6869]: Usuario diego inició sesión desde 186.15.70.120
+2026-11-02 07:43:56 [INFO] correo[8951]: Pedido #1793 creado correctamente
+2026-11-02 07:43:59 [CRITICAL] api-gateway[4314]: Intentos de acceso masivos detectados desde 45.33.12.9
+2026-11-02 07:44:00 [INFO] reportes[3711]: Usuario gaby inició sesión desde 192.168.1.22
+2026-11-02 07:44:01 [INFO] reportes[8291]: Usuario gaby inició sesión desde 10.0.0.5
+2026-11-02 07:44:05 [DEBUG] inventario[7022]: Cache hit para clave user:7270
+2026-11-02 07:44:06 [INFO] pagos[3480]: Reporte mensual generado en 2528 ms
+2026-11-02 07:44:09 [INFO] pagos[5059]: Pedido #2380 creado correctamente
+2026-11-02 07:44:12 [INFO] inventario[1894]: Usuario diego cerró sesión
+2026-11-02 07:44:17 [DEBUG] correo[7895]: Cache hit para clave user:3830
+2026-11-02 07:44:17 [DEBUG] api-gateway[9300]: Cache hit para clave user:9209
+2026-11-02 07:44:19 [INFO] correo[4329]: Usuario root cerró sesión
+2026-11-02 07:44:21 [CRITICAL] auth[8428]: Intentos de acceso masivos detectados desde 186.15.70.120
+2026-11-02 07:44:24 [WARN] correo[5247]: Uso de memoria al 78%
+2026-11-02 07:44:26 [CRITICAL] reportes[2262]: Base de datos fuera de línea
+2026-11-02 07:44:30 [ERROR] reportes[2889]: Login fallido para usuario ana desde 186.15.70.120
+2026-11-02 07:44:35 [INFO] auth[7870]: Usuario fabian cerró sesión
+2026-11-02 07:44:39 [INFO] pagos[9450]: Usuario hugo inició sesión desde 172.16.4.2
+2026-11-02 07:44:40 [WARN] correo[5979]: Uso de memoria al 74%
+2026-11-02 07:44:40 [ERROR] reportes[1157]: Timeout conectando a db-primaria:5432
+2026-11-02 07:44:46 [INFO] inventario[2524]: Usuario gaby inició sesión desde 201.204.33.8
+2026-11-02 07:44:47 [ERROR] auth[2020]: Pago #3141 rechazado: fondos insuficientes
+2026-11-02 07:44:49 [WARN] auth[4321]: Uso de memoria al 80%
+2026-11-02 07:44:52 [CRITICAL] pagos[8404]: Base de datos fuera de línea
+2026-11-02 07:44:53 [ERROR] inventario[7492]: NullPointerException en correo.procesar()
+2026-11-02 07:44:55 [ERROR] pagos[2989]: Login fallido para usuario diego desde 45.33.12.9
+2026-11-02 07:45:00 [INFO] auth[4239]: Health check OK
+2026-11-02 07:45:03 [ERROR] api-gateway[1483]: Pago #7990 rechazado: fondos insuficientes
+2026-11-02 07:45:04 [ERROR] pagos[5835]: Pago #8848 rechazado: fondos insuficientes
+2026-11-02 07:45:08 [ERROR] reportes[9907]: Login fallido para usuario admin desde 186.15.70.120
+2026-11-02 07:45:10 [DEBUG] correo[4588]: Consulta SQL ejecutada en 3674 ms
+2026-11-02 07:45:14 [WARN] reportes[1916]: Uso de memoria al 80%
+2026-11-02 07:45:16 [ERROR] reportes[6761]: NullPointerException en auth.procesar()
+2026-11-02 07:45:17 [WARN] pagos[1326]: Token próximo a expirar para diego
+2026-11-02 07:45:18 [ERROR] pagos[2817]: NullPointerException en inventario.procesar()
+2026-11-02 07:45:19 [INFO] api-gateway[8982]: Health check OK
+2026-11-02 07:45:21 [ERROR] pagos[3911]: Disco /var al 99% de capacidad
+2026-11-02 07:45:25 [DEBUG] api-gateway[3304]: Cache hit para clave user:2274
+2026-11-02 07:45:29 [WARN] api-gateway[1186]: Reintento 2/3 conectando a la base de datos
+2026-11-02 07:45:33 [ERROR] api-gateway[9078]: Pago #9946 rechazado: fondos insuficientes
+2026-11-02 07:45:37 [DEBUG] auth[6221]: Cache hit para clave user:2715
+2026-11-02 07:45:42 [ERROR] inventario[8909]: Disco /var al 73% de capacidad
+2026-11-02 07:45:48 [INFO] correo[9849]: Pedido #5612 creado correctamente
+2026-11-02 07:45:49 [INFO] api-gateway[2435]: Pedido #8869 creado correctamente
+2026-11-02 07:45:52 [DEBUG] api-gateway[8715]: Cache hit para clave user:5341
+2026-11-02 07:45:53 [DEBUG] api-gateway[8619]: Cache hit para clave user:5400
+2026-11-02 07:45:56 [WARN] pagos[1999]: Token próximo a expirar para admin
+2026-11-02 07:45:58 [WARN] auth[9226]: Uso de memoria al 71%
+2026-11-02 07:46:04 [INFO] reportes[3422]: Correo enviado a bruno@ejemplo.com
+2026-11-02 07:46:07 [ERROR] auth[9561]: Pago #7790 rechazado: fondos insuficientes
+2026-11-02 07:46:12 [WARN] api-gateway[5327]: Token próximo a expirar para root
+2026-11-02 07:46:15 [INFO] api-gateway[1635]: Reporte mensual generado en 3648 ms
+2026-11-02 07:46:17 [WARN] reportes[2609]: Uso de memoria al 90%
+2026-11-02 07:46:20 [ERROR] api-gateway[8937]: NullPointerException en api-gateway.procesar()
+2026-11-02 07:46:21 [WARN] correo[1474]: Uso de memoria al 99%
+2026-11-02 07:46:23 [INFO] api-gateway[9275]: Reporte mensual generado en 2607 ms
+2026-11-02 07:46:28 [INFO] correo[6730]: Pedido #5237 creado correctamente
+2026-11-02 07:46:33 [INFO] reportes[4387]: Pedido #7709 creado correctamente
+2026-11-02 07:46:37 [INFO] correo[6004]: Health check OK
+2026-11-02 07:46:41 [WARN] api-gateway[2676]: Tiempo de respuesta alto: 2100 ms en /api/pagos
+2026-11-02 07:46:47 [INFO] inventario[5278]: Health check OK
+2026-11-02 07:46:51 [INFO] reportes[9148]: Pedido #7857 creado correctamente
+2026-11-02 07:46:55 [INFO] correo[8794]: Health check OK
+2026-11-02 07:46:57 [WARN] pagos[6499]: Tiempo de respuesta alto: 915 ms en /api/usuarios/42
+2026-11-02 07:46:59 [DEBUG] auth[2166]: Cache hit para clave user:4187
+2026-11-02 07:47:01 [INFO] api-gateway[8496]: Usuario hugo cerró sesión
+2026-11-02 07:47:03 [INFO] pagos[3595]: Reporte mensual generado en 3221 ms
+2026-11-02 07:47:04 [INFO] reportes[7112]: Usuario diego inició sesión desde 192.168.1.10
+2026-11-02 07:47:06 [DEBUG] correo[6015]: Consulta SQL ejecutada en 272 ms
+2026-11-02 07:47:11 [CRITICAL] inventario[9031]: Base de datos fuera de línea
+2026-11-02 07:47:15 [INFO] pagos[3017]: Pedido #1612 creado correctamente
+2026-11-02 07:47:20 [DEBUG] auth[7828]: Cache hit para clave user:3024
+2026-11-02 07:47:20 [INFO] auth[9524]: Pedido #3247 creado correctamente
+2026-11-02 07:47:22 [INFO] inventario[9571]: Usuario carla cerró sesión
+2026-11-02 07:47:27 [INFO] auth[1208]: Health check OK
+2026-11-02 07:47:28 [INFO] pagos[8483]: Pedido #8606 creado correctamente
+2026-11-02 07:47:31 [DEBUG] auth[1158]: Consulta SQL ejecutada en 2722 ms
+2026-11-02 07:47:33 [INFO] auth[7566]: Reporte mensual generado en 3946 ms
+2026-11-02 07:47:37 [CRITICAL] pagos[2699]: Base de datos fuera de línea
+2026-11-02 07:47:38 [INFO] reportes[3140]: Reporte mensual generado en 3774 ms
+2026-11-02 07:47:38 [WARN] correo[4669]: Reintento 3/3 conectando a la base de datos
+2026-11-02 07:47:42 [DEBUG] correo[1894]: Consulta SQL ejecutada en 2640 ms
+2026-11-02 07:47:44 [ERROR] auth[9305]: Login fallido para usuario diego desde 10.0.0.5
+2026-11-02 07:47:45 [INFO] inventario[2944]: Reporte mensual generado en 3057 ms
+2026-11-02 07:47:49 [ERROR] reportes[5990]: NullPointerException en api-gateway.procesar()
+2026-11-02 07:47:51 [WARN] correo[8751]: Reintento 3/3 conectando a la base de datos
+2026-11-02 07:47:54 [INFO] auth[1750]: Usuario bruno cerró sesión

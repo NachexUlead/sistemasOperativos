@@ -1,0 +1,455 @@
+
+2026-11-27T16:35:48.311937+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       6.2Gi       3.2Mi        16Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:36:01.396623+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       6.1Gi       3.2Mi        16Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:36:12.913837+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       5.9Gi       3.2Mi        16Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:36:22.921602+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       5.7Gi       3.2Mi        16Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:36:32.935401+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       5.4Gi       3.2Mi        17Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:36:44.454865+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       5.2Gi       3.2Mi        17Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:36:54.517712+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       5.0Gi       3.2Mi        17Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:37:04.529325+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       4.8Gi       3.2Mi        17Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:37:16.048024+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       4.6Gi       3.2Mi        17Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:37:26.062636+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       4.2Gi       3.2Mi        18Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:37:40.943157+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       3.8Gi       3.2Mi        18Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:37:52.554599+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       3.5Gi       3.2Mi        18Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:38:02.559554+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       3.2Gi       3.2Mi        19Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:38:12.582970+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       2.9Gi       3.2Mi        19Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:38:24.099128+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       2.6Gi       3.2Mi        19Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:38:34.113156+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       2.5Gi       3.2Mi        19Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:38:44.128524+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       2.3Gi       3.2Mi        20Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:38:55.933210+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       2.2Gi       3.2Mi        20Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:39:05.992445+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       2.0Gi       3.2Mi        20Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:39:16.892809+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       1.9Gi       3.2Mi        20Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:39:28.311901+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       1.7Gi       3.2Mi        20Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:39:38.337025+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       1.6Gi       3.2Mi        20Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:39:48.927180+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       1.4Gi       3.2Mi        21Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:39:58.369215+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       1.2Gi       3.2Mi        21Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:40:09.781858+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       872Mi       3.2Mi        21Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:40:19.803141+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       414Mi       3.2Mi        21Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:40:29.813784+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       190Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:40:41.212861+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       193Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:40:51.223437+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       188Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:41:01.237226+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       193Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:41:12.835983+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       188Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:41:22.844227+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       192Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:41:32.852202+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       204Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:41:44.433911+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       208Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:41:54.439879+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       206Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:42:04.455361+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       205Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:42:15.962769+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       206Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:42:25.969158+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       200Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:42:35.980492+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       206Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:42:45.986250+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       202Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:42:57.479818+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       202Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:43:07.483522+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       198Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:43:17.494284+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       197Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:43:29.115042+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       182Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:43:39.004349+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       196Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:43:49.008714+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       193Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:44:00.495670+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       191Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:44:10.502766+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       191Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:44:20.517063+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       189Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:44:31.995353+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       190Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:44:42.001371+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       196Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:44:52.008382+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       191Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:45:02.014662+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       195Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:45:13.498807+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       202Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:45:23.506102+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       188Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:45:33.514051+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       187Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:45:44.991522+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       194Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:45:55.013836+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       202Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:46:05.021635+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       194Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:46:16.497181+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       198Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:46:26.508510+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       201Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:46:36.709044+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       193Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:46:48.030302+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       200Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:46:58.046186+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       200Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:47:08.084148+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       194Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:47:19.524272+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       192Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:47:29.540091+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       194Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:47:39.564082+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       198Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:47:49.571994+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       190Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:48:01.008344+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       192Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:48:11.243286+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       191Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:48:21.109087+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       197Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:48:32.546615+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       185Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:48:42.552497+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       184Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:48:52.560404+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       186Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:49:03.984563+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       193Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:49:13.991293+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       189Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:49:24.007583+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       180Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:49:35.447760+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       178Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:49:45.478932+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       177Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:49:55.483872+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       178Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:50:05.492767+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       183Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:50:16.943900+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       182Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:50:26.949107+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       185Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:50:36.955887+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       201Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:50:48.365915+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       192Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:50:58.374020+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       191Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:51:08.385274+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       195Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:51:19.762554+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       190Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:51:29.769972+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       185Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi
+
+2026-11-27T16:51:39.775129+00:00
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       1.2Gi       192Mi       3.2Mi        22Gi        22Gi
+Swap:          6.0Gi       466Mi       5.5Gi

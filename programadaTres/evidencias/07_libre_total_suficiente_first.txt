@@ -1,0 +1,30 @@
+Estrategia: first; tamaños KB: [100, 100, 300]
+('crear', 'A', 300): en memoria; partición 3
+Partición   Tamaño KB Estado    Proceso           No utilizada KB
+1                 100 Libre     -                             100
+2                 100 Libre     -                             100
+3                 300 Ocupada   A                               0
+No utilizada: fragmentación interna si está ocupada; capacidad si está libre.
+Cola de espera: vacía
+Memoria total: 500 KB
+Memoria utilizada por procesos: 300 KB
+Memoria libre: 200 KB
+Fragmentación interna: 0 KB
+Utilización efectiva: 60.00%
+Procesos en espera: 0
+Comprobación: 500 = 300 + 0 + 200 KB
+
+('crear', 'B', 150): esperando; partición None
+Partición   Tamaño KB Estado    Proceso           No utilizada KB
+1                 100 Libre     -                             100
+2                 100 Libre     -                             100
+3                 300 Ocupada   A                               0
+No utilizada: fragmentación interna si está ocupada; capacidad si está libre.
+Cola de espera: B (150 KB)
+Memoria total: 500 KB
+Memoria utilizada por procesos: 300 KB
+Memoria libre: 200 KB
+Fragmentación interna: 0 KB
+Utilización efectiva: 60.00%
+Procesos en espera: 1
+Comprobación: 500 = 300 + 0 + 200 KB

@@ -1,0 +1,24 @@
+PID=408 modo=full archivo=/home/ignacio_marin/.local/share/laboratorio4/datos/ventas_0p1gb.csv
+{
+  "mode": "full",
+  "input": "/home/ignacio_marin/.local/share/laboratorio4/datos/ventas_0p1gb.csv",
+  "bytes": 100000025,
+  "chunk_size": null,
+  "pid": 408,
+  "elapsed_s": 0.5055203269999993,
+  "max_rss_kib": 416656,
+  "utc": "2026-11-27T16:10:10.875570+00:00",
+  "rows": 3846153,
+  "units": 19230549,
+  "revenue_centavos": 95909463167,
+  "revenue_by_region": {
+    "0": 11983449164,
+    "1": 11989507987,
+    "2": 11991719654,
+    "3": 11990149136,
+    "4": 11982840652,
+    "5": 11989329377,
+    "6": 11991973106,
+    "7": 11990494091
+  }
+}

@@ -1,0 +1,31 @@
+lab3$ source ./cambiar_java.sh 99; echo "Código de salida: $?"
+Uso: source ./cambiar_java.sh 11|17|21
+Código de salida: 2
+lab3$ source ./cambiar_java.sh; echo "Código de salida: $?"
+Uso: source ./cambiar_java.sh 11|17|21
+Código de salida: 2
+lab3$ echo "La terminal sigue funcionando"
+La terminal sigue funcionando
+lab3$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

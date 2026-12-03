@@ -1,0 +1,8 @@
+En BLOQUEO, una solicitud que encuentra la impresora ocupada se rechaza y requiere reintento manual.
+Al liberar P1, P2 y P3 permanecen bloqueados y la impresora queda libre hasta una nueva solicitud.
+Si P3 reintenta antes que P2, obtiene la impresora; este modo no garantiza orden de llegada.
+En COLA, P2 y P3 esperan en FIFO y reciben automáticamente el dispositivo en ese orden.
+BLOQUEO evita mantener una cola, pero exige reintentos y puede dejar el recurso ocioso con trabajo pendiente.
+COLA conserva las solicitudes y evita ese ocio por falta de reintentos, a cambio de mantener la espera organizada.
+En el ejemplo completo, BLOQUEO registra 5 solicitudes, 2 no inmediatas y 3 asignaciones; COLA registra 3, 2 y 3.
+Si un bloqueado nunca reintenta, no obtiene la impresora; los contadores no permiten calcular un porcentaje de utilización temporal.

@@ -1,0 +1,330 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4023 >>
+stream
+0.08 0.28 0.36 rg BT /F2 15 Tf 48 785 Td (Taller dos: análisis y vigilancia de logs) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 759 Td (Sistemas Operativos · III cuatrimestre 2026) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 738 Td (Firma del trabajo: CENTINELA DE LOGS | observar, contar, explicar.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 717 Td (Solución basada en Taller 2.pdf y el simulador_log.py original. Los comandos se ejecutaron) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 703 Td (en Bash sobre Linux/WSL. Las marcas de tiempo usan America/Costa_Rica \(UTC-6\).) Tj ET
+0.08 0.28 0.36 rg BT /F2 12 Tf 48 682 Td (Preparación y criterio de reproducción) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 659 Td (Se conservan los materiales entregados en material_original/. El simulador se extrajo sin) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 645 Td (cambios. Desde esta carpeta:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 619 Td (python3 simulador_log.py --lineas 500 --semilla 42 --rafagas) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 607 Td (ls -l app.log) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 595 Td (wc -l app.log) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 583 Td (python3 simulador_log.py --help) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 559 Td (Resultado: 500 líneas. Primera fecha: 2026-11-02 07:33:17; última: 2026-11-02 07:58:30. La) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 545 Td (semilla reproduce la secuencia de mensajes con la misma versión de Python; las fechas) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 531 Td (dependen del momento de ejecución. Por ello se conserva app.log, sin sobrescribirlo con el) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 517 Td (ejercicio en vivo.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 496 Td (Evidencia: evidencias/01_preparacion.txt y sus imágenes PNG.) Tj ET
+0.08 0.28 0.36 rg BT /F2 12 Tf 48 475 Td (Actividad 1: lectura por bloques) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 452 Td (Demostración ejecutada: wc -l, head -n 5, tail -n 5, tail -n +495, sed -n '100,110p' y head) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 438 Td (-n 110 | tail -n 11. tail -n +495 muestra 6 líneas, desde 495 hasta 500 inclusive. Los) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 424 Td (rangos de sed incluyen ambos extremos.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 403 Td (Ejercicio 1. Dos formas de mostrar las líneas 250 a 260:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 377 Td (sed -n '250,260p' app.log) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 365 Td (head -n 260 app.log | tail -n 11) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 341 Td (Ambas producen 11 líneas idénticas; se verificó con cmp. Se conservan en) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 327 Td (salidas/lineas250_260_sed.txt y salidas/lineas250_260_head_tail.txt.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 306 Td (Ejercicio 2. Últimas 50 líneas:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 280 Td (tail -n 50 app.log > ultimas50.txt) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 268 Td (wc -l ultimas50.txt) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 244 Td (Resultado: 50 líneas.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 223 Td (Ejercicios 3 y 4. División y primera línea de cada bloque:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 197 Td (split -l 100 app.log bloque_) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 185 Td (wc -l bloque_*) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 173 Td (for b in bloque_*; do echo "== $b"; head -n 1 "$b"; done) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 149 Td (Se crearon 5 archivos: bloque_aa a bloque_ae. Cada uno tiene 100 líneas porque 500/100 = 5,) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 135 Td (sin resto. La concatenación de los bloques reproduce el original.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 114 Td (less app.log permite navegar: espacio avanza, /ERROR busca y q sale. En la ejecución) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 100 Td (automatizada su salida se redirigió a salidas/lectura_less.txt; la navegación interactiva se) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 86 Td (puede repetir en una terminal.) Tj ET
+BT /F1 9 Tf 48 30 Td (Centinela de logs | Taller dos | 1) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3877 >>
+stream
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 785 Td (Evidencias: 02_lectura_demostracion y 03_lectura_ejercicios.) Tj ET
+0.08 0.28 0.36 rg BT /F2 12 Tf 48 764 Td (Actividad 2: grep y redirecciones) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 741 Td (La numeración de la guía repite el ejercicio 4 y empieza en 2; se resolvieron todos los) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 727 Td (puntos.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 706 Td (Demostración: se guardaron ERROR con > y se agregaron CRITICAL con >> en) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 692 Td (salidas/errores.txt: 97 líneas. tee guardó 22 logins fallidos. La consulta a un archivo) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 678 Td (inexistente devuelve 2 y su stderr se conserva en salidas/fallos.txt. La evidencia también) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 664 Td (prueba -i, -n, -m y -E.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 643 Td (Ejercicio 2. grep -c ERROR app.log y grep -c '\\[ERROR\\]' app.log dan ambos 78. Aquí ERROR) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 629 Td (solo aparece como nivel. El segundo patrón es más preciso porque exige los corchetes) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 615 Td (literales: evita contar la palabra ERROR dentro de un mensaje de otro nivel. Los corchetes) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 601 Td (se escapan una sola vez dentro de comillas simples.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 580 Td (Ejercicio 3. Excluir DEBUG:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 554 Td (grep -v '\\[DEBUG\\]' app.log > salidas/sin_debug.txt) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 530 Td (Quedan 443 líneas: 500 - 57.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 509 Td (Ejercicio 4, conteo por nivel:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 483 Td (for n in DEBUG INFO WARN ERROR CRITICAL; do) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 471 Td (  echo "$n: $\(grep -c "\\[$n\\]" app.log\)") Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 459 Td (done > salidas/conteo_niveles.txt) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 430 Td (DEBUG: 57) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 418 Td (INFO: 257) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 406 Td (WARN: 89) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 394 Td (ERROR: 78) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 382 Td (CRITICAL: 19) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 358 Td (La suma es 500; ERROR + CRITICAL = 97.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 337 Td (Investigación de seguridad. Ranking de IPs con login fallido:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 311 Td (grep 'Login fallido' app.log |) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 299 Td (  grep -oE '[0-9]+\(\\.[0-9]+\){3}' |) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 287 Td (  sort | uniq -c | sort -rn > salidas/ips_sospechosas.txt) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 258 Td (7 45.33.12.9) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 246 Td (      7 201.204.33.8) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 234 Td (      4 186.15.70.120) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 222 Td (      2 10.0.0.17) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 210 Td (      1 192.168.1.10) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 198 Td (      1 10.0.0.5) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 174 Td (45.33.12.9 y 201.204.33.8 empatan con 7 fallos; son direcciones externas. 186.15.70.120) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 160 Td (tiene 4. Las tres concentran 18 de 22 fallos. 10.x.x.x y 192.168.x.x son privadas. Este) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 146 Td (ranking describe datos simulados; por sí solo no demuestra un ataque real.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 125 Td (Ejercicio 5. Servicio con más ERROR, tomando el cuarto campo y quitando el PID:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 99 Td (grep '\\[ERROR\\]' app.log | awk '{print $4}' |) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 87 Td (  cut -d'[' -f1 | sort | uniq -c | sort -rn) Tj ET
+BT /F1 9 Tf 48 30 Td (Centinela de logs | Taller dos | 2) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4492 >>
+stream
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 785 Td (17 reportes) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 773 Td (     17 pagos) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 761 Td (     12 auth) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 749 Td (     12 api-gateway) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 737 Td (     10 inventario) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 725 Td (     10 correo) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 701 Td (Hay empate: pagos y reportes, 17 ERROR cada uno. Si se incluyen CRITICAL, pagos encabeza con) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 687 Td (21 eventos. salidas/alertas_por_servicio.txt conserva esa segunda interpretación; el script) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 673 Td (de reporte usa ERROR o CRITICAL como define su contador de alerta.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 652 Td (Ejercicio 6. Contexto previo a cada CRITICAL:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 626 Td (grep -n -B 2 '\\[CRITICAL\\]' app.log > salidas/criticos_contexto.txt) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 602 Td (Sí se ven advertencias previas. La línea 106 muestra un WARN por reintento a la base de) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 588 Td (datos y la 107 un CRITICAL de base fuera de línea. Las líneas 368 y 369 repiten una) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 574 Td (secuencia de reintento y servicio sin respuesta. Otros CRITICAL están precedidos por INFO o) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 560 Td (DEBUG. La cercanía temporal no garantiza causalidad; el simulador elige los eventos) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 546 Td (aleatoriamente.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 525 Td (Evidencias: 04_grep_demostracion, 05_grep_ejercicios y todos los archivos en salidas/.) Tj ET
+0.08 0.28 0.36 rg BT /F2 12 Tf 48 504 Td (Actividad 3: seguimiento en tiempo real) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 481 Td (Se realizaron pruebas reales con procesos concurrentes. El historial de 500 líneas queda) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 467 Td (intacto: las nuevas escrituras están en vivo/. Para repetir manualmente, abrir dos) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 453 Td (terminales desde esta carpeta.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 432 Td (Terminal 1:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 406 Td (python3 simulador_log.py --archivo vivo/app_vivo.log --tasa 3 --rafagas) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 382 Td (Terminal 2, opciones de la demostración \(detener cada una con Ctrl+C\):) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 356 Td (tail -f vivo/app_vivo.log) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 344 Td (tail -n 0 -f vivo/app_vivo.log) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 332 Td (tail -f vivo/app_vivo.log | grep --line-buffered -E '\\[\(ERROR|CRITICAL\)\\]') Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 320 Td (tail -f vivo/app_vivo.log | grep --line-buffered CRITICAL | tee salidas/criticos_vivo.txt) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 296 Td (Ejercicio 1. Se vigiló durante 60 segundos con el script completado:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 270 Td (bash scripts/vigilar_log.sh vivo/app_vivo.log 60 'Login fallido') Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 258 Td (wc -l salidas/logins_vivo.txt) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 234 Td (Resultado: 11 logins fallidos. La captura original está en capturas/ y su copia identificada) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 220 Td (en salidas/logins_vivo.txt. Se capturaron además 12 CRITICAL. tail -n 0 evita incluir líneas) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 206 Td (históricas.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 185 Td (Ejercicio 2. Se mantuvieron simultáneamente dos filtros iguales, con y sin --line-buffered.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 171 Td (Mientras seguían activos se midieron sus archivos:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 145 Td (Comparación mientras los filtros siguen ejecutándose \(bytes en disco\):) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 133 Td (t=12.0s: con buffering=0; --line-buffered=192) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 121 Td (t=30.0s: con buffering=0; --line-buffered=751) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 109 Td (t=55.0s: con buffering=0; --line-buffered=1036) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 85 Td (Sin --line-buffered, grep acumula la salida cuando escribe hacia un archivo o tubería. Por) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 71 Td (eso el archivo permanece vacío aunque ya haya coincidencias. Con --line-buffered cada) Tj ET
+BT /F1 9 Tf 48 30 Td (Centinela de logs | Taller dos | 3) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 4821 >>
+stream
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 785 Td (coincidencia se entrega inmediatamente. Terminar un proceso por señal puede perder lo que) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 771 Td (queda en su buffer; no significa que no ocurrieran eventos.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 750 Td (Rotación. Se ejecutó el simulador a 5 líneas/s, rotando cada 40 líneas durante 18 segundos;) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 736 Td (ambos tail se iniciaron sobre el mismo archivo vacío antes del generador. Los observadores) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 722 Td (se mantuvieron varios segundos después de terminar el generador para dar tiempo a reabrir el) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 708 Td (nombre.) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 682 Td (python3 simulador_log.py --archivo vivo/rotacion.log --tasa 5 --rotar 40 --duracion 18 --semilla ) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 670 Td (42) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 658 Td (tail -n 0 -f vivo/rotacion.log) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 646 Td (tail -n 0 -F vivo/rotacion.log) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 622 Td (En la prueba incluida, salidas/rotacion_descriptor.txt conserva 40 eventos y) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 608 Td (salidas/rotacion_nombre.txt conserva 82 eventos más 4 avisos de reapertura de tail \(86) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 594 Td (líneas totales\). Los avisos son diagnósticos de la herramienta, no eventos del simulador.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 580 Td (tail -f conserva el descriptor del archivo original y deja de recibir líneas cuando se) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 566 Td (renombra. tail -F sigue el nombre y vuelve a abrir el nuevo archivo. La reapertura puede) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 552 Td (tardar algunos segundos; no garantiza conservar cada línea si las rotaciones son demasiado) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 538 Td (rápidas.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 517 Td (En producción se prefiere tail -F porque vuelve a abrir el log por su nombre tras la) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 503 Td (rotación y continúa el seguimiento.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 482 Td (Ejercicio 3. Formato web, 4 líneas/s durante 10 segundos:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 456 Td (python3 simulador_log.py --formato web --archivo vivo/web.log --tasa 4) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 444 Td (tail -f vivo/web.log | grep --line-buffered -E '" 5[0-9]{2} ') Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 420 Td (Resultado: 39 solicitudes y 4 respuestas 5xx capturadas en salidas/web_5xx_vivo.txt. El) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 406 Td (patrón exige un código de tres cifras que empieza en 5 después del cierre de comillas de la) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 392 Td (solicitud.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 371 Td (Ejercicio 4. Se ejecutó watch con intervalo de 2 s durante 8 s en una pseudoterminal. El) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 357 Td (registro original con secuencias de control está en evidencias/watch_terminal.raw. Código) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 343 Td (124 corresponde al límite de tiempo del ensayo.) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 317 Td (watch -n 2 "grep -c ERROR vivo/app_vivo.log") Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 293 Td (Evidencias: 06_vivo_logins_criticos, 07_buffering, 08_rotacion, 09_web y 12_vigilancia_60s.) Tj ET
+0.08 0.28 0.36 rg BT /F2 12 Tf 48 272 Td (Actividad 4: rango de tiempo) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 249 Td (La comparación lexicográfica funciona para AAAA-MM-DD HH:MM:SS con campos de ancho fijo y la) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 235 Td (misma zona horaria. Se compara fecha y hora completas para admitir cruces de medianoche.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 214 Td (Ejercicio 1. Ventana elegida, inicio incluido y final excluido: 2026-11-02 07:33:17 a) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 200 Td (2026-11-02 07:43:17.) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 174 Td (awk -v d='2026-11-02 07:33:17' -v h='2026-11-02 07:43:17' \\) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 162 Td (  '$3 == "[ERROR]" && \($1" "$2\) >= d && \($1" "$2\) < h' \\) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 150 Td (  app.log > salidas/ventana.txt) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 126 Td (Resultado: 24 ERROR; la ventana completa contiene 201 eventos de todos los niveles. Para) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 112 Td (responder qué pasó entre esas horas con un solo comando, quitar la condición del nivel:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 86 Td (awk -v d='2026-11-02 07:33:17' -v h='2026-11-02 07:43:17' \\) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 74 Td (  '\($1" "$2\) >= d && \($1" "$2\) < h' app.log) Tj ET
+BT /F1 9 Tf 48 30 Td (Centinela de logs | Taller dos | 4) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 5273 >>
+stream
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 785 Td (La demostración de últimos cinco minutos usó date -d \(con alternativa date -v para macOS\) y) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 771 Td (guardó 96 líneas en salidas/ultimos5min.txt al momento de su ejecución. Ese resultado cambia) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 757 Td (al ejecutar el comando a otra hora. El generador en lote suma intervalos aleatorios: su) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 743 Td (última marca puede quedar ligeramente por delante del reloj; se conservó el filtro literal) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 729 Td (de la guía, que solo establece un límite inferior.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 708 Td (Ejercicio 2. Errores por minuto:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 682 Td (awk '$3 == "[ERROR]" {print $1, substr\($2,1,5\)}' app.log |) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 670 Td (  sort | uniq -c | sort -rn) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 646 Td (El minuto con más ERROR fue 2026-11-02 07:57: 13 eventos. De ellos, 13 corresponden a) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 632 Td (posiciones de ráfaga y 0 a posiciones normales. Sí coincide con una ráfaga. Se comprobó) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 618 Td (contra la regla del simulador en modo lote: i % 125 >= 100, con i comenzando en cero. Los) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 604 Td (datos están en salidas/picos_rafagas.csv.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 583 Td (Se incluye la fecha en el agrupamiento para no mezclar el mismo minuto de días diferentes.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 569 Td (sort antes de uniq reúne las claves aunque el archivo no esté ordenado.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 548 Td (Ejercicio 3. En web.log, DD/Mes/AAAA no coloca primero el año y los meses son abreviaturas.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 534 Td (Por ejemplo, 31/Oct/2026 se ordena después de 01/Nov/2026 como texto, aunque ocurrió antes.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 520 Td (La solución es interpretar el mes y la zona horaria, convertir cada fecha a un timestamp) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 506 Td (numérico o a AAAA-MM-DD HH:MM:SS normalizado a una zona común y comparar entonces. En Python) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 492 Td (se puede usar datetime.strptime\(fecha, '%d/%b/%Y:%H:%M:%S %z'\) con locale de meses en) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 478 Td (inglés. La zona -0600 del generador web es fija; el análisis debe respetarla.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 457 Td (Evidencia: 10_tiempo y salidas/ventana_limites.txt.) Tj ET
+0.08 0.28 0.36 rg BT /F2 12 Tf 48 436 Td (Actividad 5: scripts completados) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 413 Td (scripts/reporte_log.sh resuelve los seis TODO: valida existencia y lectura, cuenta niveles,) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 399 Td (clasifica los cinco servicios con más ERROR o CRITICAL, clasifica IPs con login fallido,) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 385 Td (muestra los cinco CRITICAL más recientes en orden de archivo y aplica el umbral. Los) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 371 Td (reportes incluyen la firma Centinela de logs y nombres únicos para no sobrescribir) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 357 Td (ejecuciones en el mismo segundo.) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 331 Td (bash scripts/reporte_log.sh app.log 50) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 319 Td (echo $?) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 307 Td (bash scripts/reporte_log.sh app.log 1000) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 295 Td (echo $?) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 283 Td (bash scripts/reporte_log.sh no_existe.log) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 271 Td (echo $?) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 247 Td (Resultados comprobados: 97 >= 50 devuelve ALERTA y código 2; 97 < 1000 devuelve OK y código) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 233 Td (0; archivo inexistente devuelve código 1 por stderr. Umbral inválido devuelve 64. El umbral) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 219 Td (igual al número de errores también devuelve 2. Se incluyen reportes en reportes/.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 198 Td (scripts/vigilar_log.sh valida archivo, segundos enteros positivos y expresión regular.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 184 Td (Conserva tail -n 0 -F, grep --line-buffered y tee, y termina sus procesos propios al) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 170 Td (finalizar o recibir una señal. No depende de timeout. Emplea FIFO en el temporal Linux) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 156 Td (porque el filesystem de Windows de esta carpeta no permite crearlos; las capturas finales) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 142 Td (quedan en capturas/. Evita pkill, que podría afectar otras vigilancias de la misma sesión.) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 116 Td (bash scripts/vigilar_log.sh vivo/app_vivo.log 30 'Login fallido') Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 92 Td (La prueba de 60 s dejó una captura con líneas. Las 10 pruebas de scripts pasaron: límites de) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 78 Td (umbral, datos vacíos, ausencia de coincidencias, rutas con espacios, parámetros inválidos,) Tj ET
+BT /F1 9 Tf 48 30 Td (Centinela de logs | Taller dos | 5) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 3107 >>
+stream
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 785 Td (formato web, nombres únicos, filtro de líneas nuevas y limpieza de hijos al terminar.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 771 Td (Registro: evidencias/13_pruebas_scripts.txt.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 750 Td (Reto opcional implementado: reporte web por código HTTP y alerta por 5xx:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 724 Td (bash scripts/reporte_log.sh --web vivo/web.log 2) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 700 Td (No se modifica cron. Para programarlo manualmente, se propone la siguiente entrada,) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 686 Td (adaptando la ruta absoluta y escapando los espacios dentro del comando:) Tj ET
+0.1 0.12 0.15 rg BT /F3 8 Tf 48 660 Td (*/5 * * * * cd '/ruta/absoluta/tallerDos' && bash scripts/reporte_log.sh app.log 50) Tj ET
+0.08 0.28 0.36 rg BT /F2 12 Tf 48 636 Td (Evidencias y entrega) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 613 Td (evidencias/ contiene registros .txt de comandos y salidas reales, y versiones PNG) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 599 Td (renderizadas de esos registros. Las imágenes están identificadas como renderizaciones: no) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 585 Td (son screenshots de una ventana gráfica de terminal. El registro .raw conserva la sesión de) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 571 Td (watch. Para cumplir literalmente el requisito de screenshots, tomar capturas directas de la) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 557 Td (terminal al repetir los checkpoints indicados; los comandos y resultados ya están) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 543 Td (preparados.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 522 Td (El índice evidencias/indice.html permite revisar los registros y sus imágenes. Cada imagen) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 508 Td (indica su fuente .txt y se divide en páginas cuando es larga. La solución explica todos los) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 494 Td (checkpoints; los scripts Bash originales escritos para la actividad se encuentran juntos en) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 480 Td (scripts/.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 459 Td (La guía solicita dos enlaces de OneDrive: uno para salidas/ y otro para scripts/. Ambas) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 445 Td (carpetas están dentro de la ruta local de OneDrive del proyecto. Falta crear sus enlaces con) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 431 Td (Compartir > Copiar vínculo en OneDrive y pegarlos en la entrega; una ruta local no es un) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 417 Td (enlace compartido y desde esta sesión no se verificó sincronización ni se publicaron) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 403 Td (archivos.) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 382 Td (Material consultado: material_original/Taller 2.pdf, páginas 1 a 9; simulador_log.py) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 368 Td (entregado en el ZIP complementario. Los resultados numéricos provienen de los archivos) Tj ET
+0.1 0.12 0.15 rg BT /F1 10 Tf 48 354 Td (incluidos.) Tj ET
+BT /F1 9 Tf 48 30 Td (Centinela de logs | Taller dos | 6) Tj ET
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000155 00000 n 
+0000000252 00000 n 
+0000000354 00000 n 
+0000000449 00000 n 
+0000000595 00000 n 
+0000004670 00000 n 
+0000004816 00000 n 
+0000008745 00000 n 
+0000008893 00000 n 
+0000013438 00000 n 
+0000013586 00000 n 
+0000018460 00000 n 
+0000018608 00000 n 
+0000023934 00000 n 
+0000024082 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+27242
+%%EOF

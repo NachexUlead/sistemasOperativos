@@ -1,0 +1,28 @@
+$ grep '\[ERROR\]' app.log > salidas/errores.txt
+
+$ grep '\[CRITICAL\]' app.log >> salidas/errores.txt; wc -l salidas/errores.txt
+97 salidas/errores.txt
+
+$ grep 'Login fallido' app.log | tee salidas/logins.txt | wc -l
+22
+
+$ grep ERROR archivo_que_no_existe.log 2> salidas/fallos.txt
+
+[Código de salida: 2]
+
+$ cat salidas/fallos.txt
+grep: archivo_que_no_existe.log: No such file or directory
+
+$ grep -im 2 error app.log
+2026-11-02 07:33:56 [ERROR] reportes[4295]: Disco /var al 73% de capacidad
+2026-11-02 07:35:09 [ERROR] api-gateway[3607]: Disco /var al 85% de capacidad
+
+$ grep -nm 3 CRITICAL app.log
+58:2026-11-02 07:36:11 [CRITICAL] inventario[1986]: Intentos de acceso masivos detectados desde 45.33.12.9
+107:2026-11-02 07:38:45 [CRITICAL] auth[9307]: Base de datos fuera de línea
+109:2026-11-02 07:38:53 [CRITICAL] api-gateway[7697]: Base de datos fuera de línea
+
+$ grep -Em 3 '\[(ERROR|CRITICAL)\]' app.log
+2026-11-02 07:33:56 [ERROR] reportes[4295]: Disco /var al 73% de capacidad
+2026-11-02 07:35:09 [ERROR] api-gateway[3607]: Disco /var al 85% de capacidad
+2026-11-02 07:35:57 [ERROR] correo[5636]: Login fallido para usuario diego desde 201.204.33.8

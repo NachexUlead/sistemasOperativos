@@ -1,0 +1,20 @@
+$ cat vivo/generador_web.txt
+[simulador] Escribiendo en vivo/web.log a 4.0 líneas/s. Ctrl+C para detener.
+
+[simulador] Fin. 39 líneas escritas.
+
+$ wc -l vivo/web.log salidas/web_5xx_vivo.txt
+  39 vivo/web.log
+   4 salidas/web_5xx_vivo.txt
+  43 total
+
+$ cat salidas/web_5xx_vivo.txt
+192.168.1.10 - - [02/Nov/2026:07:59:52 -0600] "GET / HTTP/1.1" 503 412 "-" "curl/8.4.0"
+192.168.1.22 - - [02/Nov/2026:07:59:53 -0600] "GET /logout HTTP/1.1" 502 405 "-" "python-requests/2.31"
+186.15.70.120 - - [02/Nov/2026:07:59:54 -0600] "DELETE /api/usuarios/42 HTTP/1.1" 500 224 "-" "Mozilla/5.0 (X11; Linux x86_64)"
+201.204.33.8 - - [02/Nov/2026:07:59:59 -0600] "PUT /static/logo.png HTTP/1.1" 500 75 "-" "python-requests/2.31"
+
+$ bash scripts/reporte_log.sh --web vivo/web.log 2; echo "Código de salida: $?"
+Reporte guardado en: reportes/reporte_20261102_080053_SSMH2E.txt
+ALERTA: 4 eventos; umbral 2.
+Código de salida: 2

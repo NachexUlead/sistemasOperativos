@@ -1,0 +1,54 @@
+$ bash -n scripts/reporte_log.sh scripts/vigilar_log.sh
+
+$ bash scripts/reporte_log.sh app.log 50; echo "Código de salida: $?"
+Reporte guardado en: reportes/reporte_20261102_075814_2gJNKQ.txt
+ALERTA: 97 eventos; umbral 50.
+Código de salida: 2
+
+$ bash scripts/reporte_log.sh app.log 1000; echo "Código de salida: $?"
+Reporte guardado en: reportes/reporte_20261102_075814_GUQmk2.txt
+OK: 97 eventos; umbral 1000.
+Código de salida: 0
+
+$ bash scripts/reporte_log.sh no_existe.log; echo "Código de salida: $?"
+Error: no se puede leer el archivo no_existe.log
+Código de salida: 1
+
+$ bash scripts/reporte_log.sh app.log abc; echo "Código de salida: $?"
+Error: el umbral debe ser un entero mayor o igual a cero.
+Código de salida: 64
+
+$ ls reportes/; cat "$(ls -t reportes/reporte_* | head -n 1)"
+reporte_20261102_075814_2gJNKQ.txt
+reporte_20261102_075814_GUQmk2.txt
+CENTINELA DE LOGS | observar, contar, explicar
+===== REPORTE DE app.log =====
+Generado: 2026-11-02 07:58:14 CST
+Líneas totales: 500
+Umbral: 1000
+Eventos de alerta: 97
+Conteo por nivel:
+DEBUG: 57
+INFO: 257
+WARN: 89
+ERROR: 78
+CRITICAL: 19
+Top 5 servicios con ERROR o CRITICAL (cantidad / servicio):
+     21 pagos
+     19 reportes
+     17 api-gateway
+     16 auth
+     14 inventario
+Ranking de IPs con login fallido (cantidad / IP):
+      7 201.204.33.8
+      7 45.33.12.9
+      4 186.15.70.120
+      2 10.0.0.17
+      1 10.0.0.5
+      1 192.168.1.10
+Últimos 5 eventos CRITICAL:
+2026-11-02 07:51:20 [CRITICAL] auth[5300]: Intentos de acceso masivos detectados desde 186.15.70.120
+2026-11-02 07:51:37 [CRITICAL] api-gateway[5908]: Servicio api-gateway no responde
+2026-11-02 07:52:41 [CRITICAL] api-gateway[6772]: Base de datos fuera de línea
+2026-11-02 07:54:21 [CRITICAL] inventario[3125]: Intentos de acceso masivos detectados desde 45.33.12.9
+2026-11-02 07:57:17 [CRITICAL] api-gateway[3888]: Servicio correo no responde

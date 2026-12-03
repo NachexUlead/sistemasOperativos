@@ -1,0 +1,42 @@
+[
+  {
+    "archivo": "01_tres_jdks",
+    "descripcion": "Ubuntu/WSL y tres JDK instalados: 11, 17 y 21."
+  },
+  {
+    "archivo": "02_editor_nano",
+    "descripcion": "Script abierto con nano; editor interactivo real."
+  },
+  {
+    "archivo": "03_chmod_ejecucion",
+    "descripcion": "Cambio del permiso de ejecución y script ejecutado con parámetro 11."
+  },
+  {
+    "archivo": "04_java_11",
+    "descripcion": "Java 11: selección, compilación y ejecución real de HolaVersion."
+  },
+  {
+    "archivo": "05_java_17",
+    "descripcion": "Java 17: selección, compilación y ejecución real de HolaVersion."
+  },
+  {
+    "archivo": "06_java_21",
+    "descripcion": "Java 21: selección, compilación y ejecución real de HolaVersion."
+  },
+  {
+    "archivo": "07_alternatives",
+    "descripcion": "Grupo privado de alternatives y enlace esclavo de javac."
+  },
+  {
+    "archivo": "08_variables_export",
+    "descripcion": "Variables locales, exportación e herencia a un proceso hijo."
+  },
+  {
+    "archivo": "09_source_y_procesos",
+    "descripcion": "Un script hijo no cambia JAVA_HOME del padre; source sí lo actualiza."
+  },
+  {
+    "archivo": "10_parametros_invalidos",
+    "descripcion": "Validación de parámetros sin cerrar la terminal."
+  }
+]

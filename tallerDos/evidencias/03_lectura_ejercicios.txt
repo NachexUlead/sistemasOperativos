@@ -1,0 +1,51 @@
+$ sed -n '250,260p' app.log | tee salidas/lineas250_260_sed.txt
+2026-11-02 07:45:21 [ERROR] pagos[3911]: Disco /var al 99% de capacidad
+2026-11-02 07:45:25 [DEBUG] api-gateway[3304]: Cache hit para clave user:2274
+2026-11-02 07:45:29 [WARN] api-gateway[1186]: Reintento 2/3 conectando a la base de datos
+2026-11-02 07:45:33 [ERROR] api-gateway[9078]: Pago #9946 rechazado: fondos insuficientes
+2026-11-02 07:45:37 [DEBUG] auth[6221]: Cache hit para clave user:2715
+2026-11-02 07:45:42 [ERROR] inventario[8909]: Disco /var al 73% de capacidad
+2026-11-02 07:45:48 [INFO] correo[9849]: Pedido #5612 creado correctamente
+2026-11-02 07:45:49 [INFO] api-gateway[2435]: Pedido #8869 creado correctamente
+2026-11-02 07:45:52 [DEBUG] api-gateway[8715]: Cache hit para clave user:5341
+2026-11-02 07:45:53 [DEBUG] api-gateway[8619]: Cache hit para clave user:5400
+2026-11-02 07:45:56 [WARN] pagos[1999]: Token próximo a expirar para admin
+
+$ head -n 260 app.log | tail -n 11 | tee salidas/lineas250_260_head_tail.txt
+2026-11-02 07:45:21 [ERROR] pagos[3911]: Disco /var al 99% de capacidad
+2026-11-02 07:45:25 [DEBUG] api-gateway[3304]: Cache hit para clave user:2274
+2026-11-02 07:45:29 [WARN] api-gateway[1186]: Reintento 2/3 conectando a la base de datos
+2026-11-02 07:45:33 [ERROR] api-gateway[9078]: Pago #9946 rechazado: fondos insuficientes
+2026-11-02 07:45:37 [DEBUG] auth[6221]: Cache hit para clave user:2715
+2026-11-02 07:45:42 [ERROR] inventario[8909]: Disco /var al 73% de capacidad
+2026-11-02 07:45:48 [INFO] correo[9849]: Pedido #5612 creado correctamente
+2026-11-02 07:45:49 [INFO] api-gateway[2435]: Pedido #8869 creado correctamente
+2026-11-02 07:45:52 [DEBUG] api-gateway[8715]: Cache hit para clave user:5341
+2026-11-02 07:45:53 [DEBUG] api-gateway[8619]: Cache hit para clave user:5400
+2026-11-02 07:45:56 [WARN] pagos[1999]: Token próximo a expirar para admin
+
+$ cmp salidas/lineas250_260_sed.txt salidas/lineas250_260_head_tail.txt && echo "Ambas formas coinciden"
+Ambas formas coinciden
+
+$ tail -n 50 app.log > ultimas50.txt; wc -l ultimas50.txt
+50 ultimas50.txt
+
+$ split -l 100 app.log bloque_; wc -l bloque_*
+  100 bloque_aa
+  100 bloque_ab
+  100 bloque_ac
+  100 bloque_ad
+  100 bloque_ae
+  500 total
+
+$ for b in bloque_*; do echo "== $b"; head -n 1 "$b"; done
+== bloque_aa
+2026-11-02 07:33:17 [DEBUG] inventario[5012]: Consulta SQL ejecutada en 576 ms
+== bloque_ab
+2026-11-02 07:38:28 [WARN] reportes[4770]: Reintento 2/3 conectando a la base de datos
+== bloque_ac
+2026-11-02 07:43:16 [INFO] api-gateway[4798]: Reporte mensual generado en 2584 ms
+== bloque_ad
+2026-11-02 07:47:56 [WARN] pagos[6536]: Tiempo de respuesta alto: 3106 ms en /static/app.js
+== bloque_ae
+2026-11-02 07:53:08 [INFO] pagos[1301]: Reporte mensual generado en 2392 ms

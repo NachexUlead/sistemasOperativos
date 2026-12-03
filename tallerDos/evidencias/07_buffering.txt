@@ -1,0 +1,4 @@
+Comparación mientras los filtros siguen ejecutándose (bytes en disco):
+t=12.0s: con buffering=0; --line-buffered=192
+t=30.0s: con buffering=0; --line-buffered=751
+t=55.0s: con buffering=0; --line-buffered=1036

@@ -1,0 +1,25 @@
+{
+  "path": "/home/ignacio_marin/.local/share/laboratorio4/datos/ventas_5gb.csv",
+  "requested_gb": 5.0,
+  "bytes": 5000000013,
+  "rows": 192307691,
+  "generation_s": 16.373,
+  "expected_totals": {
+    "rows": 192307691,
+    "units": 961527723,
+    "revenue_centavos": 4795752626051,
+    "revenue_by_region": {
+      "0": 599205843840,
+      "1": 599510936057,
+      "2": 599623671666,
+      "3": 599543999880,
+      "4": 599177651116,
+      "5": 599501144732,
+      "6": 599632389108,
+      "7": 599556989652
+    }
+  },
+  "block_bytes": 4194294,
+  "pattern": "161319 registros variados repetidos",
+  "generated_utc": "2026-11-27T16:11:32.387459+00:00"
+}

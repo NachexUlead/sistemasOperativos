@@ -1,0 +1,31 @@
+lab3$ source ./cambiar_java.sh 17
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+openjdk 17.0.21 2026-10-20
+OpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)
+OpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)
+javac 17.0.21
+lab3$ printf "JAVA_HOME=%s\nPrimer PATH=%s\n" "$JAVA_HOME" "${PATH%%:*}"
+JAVA_HOME=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+Primer PATH=/home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17/bin
+lab3$ DEMO_LOCAL="mensaje del laboratorio"
+lab3$ bash -c 'printf "Hijo sin export: %s\n" "${DEMO_LOCAL:-no heredada}"'
+Hijo sin export: no heredada
+lab3$ export DEMO_LOCAL
+lab3$ bash -c 'printf "Hijo con export: %s\n" "$DEMO_LOCAL"; printf "JAVA_HOME heredado: %s\n" "$JAVA_HOME"'
+Hijo con export: mensaje del laboratorio
+JAVA_HOME heredado: /home/ignacio_marin/.local/share/laboratorioTres/jdks/jdk-17
+lab3$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
